@@ -1,2 +1,0 @@
-# 云端流水线以 Python 标准库为主；ffmpeg / ffprobe 为外部命令（由系统 PATH 提供）。
-# 若后续改用 requests / PyYAML 等，请在此登记并固定版本。
