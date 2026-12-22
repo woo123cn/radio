@@ -1,0 +1,22 @@
+name: radio-cloud / source gate
+# 11.2：pushed_at / commit SHA 变更检测门控，事件触发（非每日抓 m3u）
+on:
+  schedule:
+    - cron: "17 3 * * *"      # 每日仅做一次门控检查，不是抓取清单
+  workflow_dispatch:
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Install package
+        run: pip install -e .
+      - name: SHA gate
+        env:
+          RADIO_GITEE_TOKEN: ${{ secrets.RADIO_GITEE_TOKEN }}
+        run: python -m radio_cloud.cli gate

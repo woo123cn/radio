@@ -1,0 +1,192 @@
+# -*- coding: utf-8 -*-
+"""Collector（1.2 / 3.2 / 10.2 / 11.2 / 11.3）：
+pushed_at / commit SHA 门控 → 拉原始快照留档 → 归一化 URL 去重 → 剔 17 条 AM / SW
+→ 按台名解析省份 / 城市与台别、解析 FM、提取 Opt 备源线索 → 候选池 260 条。
+抓取阶段只做格式归一，不做有效性判断。
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+
+from . import config as C
+from .http import fetch_text
+from .models import Candidate
+from .util import (domain_class, is_am_sw, normalize_url, parse_extinf,
+                   parse_fm_from_name, short_label, unique_id, utc_now_iso)
+
+
+_PROVINCES = (
+    "北京", "上海", "天津", "重庆", "河北", "山西", "辽宁", "吉林", "黑龙江",
+    "江苏", "浙江", "安徽", "福建", "江西", "山东", "河南", "湖北", "湖南",
+    "广东", "海南", "四川", "贵州", "云南", "陕西", "甘肃", "青海", "台湾",
+    "内蒙古", "广西", "西藏", "宁夏", "新疆", "香港", "澳门",
+)
+_CATEGORIES = (
+    "新闻", "交通", "音乐", "经济", "文艺", "故事", "生活", "都市", "乡村",
+    "交通广播", "音乐广播", "新闻广播", "经济广播", "文艺广播", "综合", "体育",
+    "旅游", "教育", "戏曲", "评书", "健康", "汽车", "财经", "民族",
+)
+_EXPLICIT_FM = re.compile(r"FM\s*(\d{2,3}(?:\.\d)?)\s*MHz?", re.I)
+
+def source_sha() -> str | None:
+    """11.2：Gitee API pushed_at / commit SHA 变更检测门控（事件触发、非每日抓 m3u）。
+
+    公开仓库可匿名；token 由 config.GITEE_TOKEN_ENV 指定，未配置走匿名。
+    网络不可达时返回 None，由 collect() 降级沿用快照（11.3 断供兜底）。
+    """
+    base = C.gitee_api_base()
+    url = f"{base}/repos/{C.GITEE_REPO}/commits?path={C.M3U_PATH}&per_page=1"
+    headers = {}
+    token = C.gitee_token()
+    if token:
+        headers["Authorization"] = f"token {token}"
+    text = fetch_text(url, headers=headers)
+    if not text:
+        return None
+    try:
+        data = json.loads(text)
+        sha = data[0].get("sha", "") if isinstance(data, list) and data else ""
+        return sha or None
+    except (ValueError, KeyError, IndexError, TypeError):
+        return None
+
+
+def load_snapshot() -> tuple[str | None, str]:
+    """11.3 断供兜底：主源不可用时降级启用原始快照 / 参考清单继续产出。"""
+    C.PATHS.ensure()
+    files = sorted(C.PATHS.snapshots.glob("*.m3u"), reverse=True)
+    for f in files:
+        return f.read_text(encoding="utf-8", errors="replace"), f.name
+    return None, ""
+
+
+def save_snapshot(text: str, sha: str) -> str:
+    C.PATHS.ensure()
+    name = f"{sha[:12] or 'snapshot'}-{utc_now_iso().replace(':', '')}.m3u"
+    p = C.PATHS.snapshots / name
+    p.write_text(text, encoding="utf-8")
+    return p.name
+
+
+def fetch_m3u() -> str | None:
+    """拉 Gitee 主清单原始快照留档；只抓 1 个主清单，不做 OAuth / 签名 / 流地址合成。
+
+    公开 raw 地址可直接读取；若收尾时改走 Gitee contents API，需按实际返回格式
+    解析 base64 内容（该格式属待提供参数范围，本骨架不预设解析规则）。
+    """
+    url = f"https://gitee.com/{C.GITEE_REPO}/raw/master/{C.M3U_PATH}"
+    headers = {}
+    token = C.gitee_token()
+    if token:
+        headers["Authorization"] = f"token {token}"
+    return fetch_text(url, headers=headers)
+
+
+def _province_of(name: str) -> str:
+    for p in _PROVINCES:
+        if p in name:
+            return p
+    return "其他"
+
+
+def _category_of(name: str) -> str:
+    for c in _CATEGORIES:
+        if c in name:
+            return c
+    return "综合"
+
+
+def _explicit_fm(name: str) -> float | None:
+    m = _EXPLICIT_FM.search(name or "")
+    if not m:
+        return None
+    v = float(m.group(1))
+    if C.FM_PARSE_MIN_MHZ <= v <= C.FM_PARSE_MAX_MHZ:
+        return round(v, 1)
+    return None
+
+
+def parse_m3u(text: str) -> list[Candidate]:
+    """1.2 / 3.2：解析 #EXTINF → 归一化 URL 去重 → 剔 AM / SW → 解析 FM / Opt / 三级维度。"""
+    lines = (text or "").splitlines()
+    used: set[str] = set()
+    out: list[Candidate] = []
+    raw_count = 0
+    pending_name = ""
+    for line in lines:
+        s = line.strip()
+        if not s:
+            continue
+        if s.startswith("#EXTINF"):
+            raw_count += 1
+            pending_name = parse_extinf(s)
+            continue
+        if s.startswith("#") or not pending_name:
+            continue
+        url = normalize_url(s)
+        if not url or url in used:
+            continue
+        used.add(url)
+        name = pending_name.strip()
+        pending_name = ""
+        if is_am_sw(name):          # 17 条 AM / SW 源头全数剔除
+            continue
+        fm = _explicit_fm(name) or parse_fm_from_name(name)
+        out.append(Candidate(
+            id=unique_id(url, used),
+            name=name,
+            url=url,
+            province=_province_of(name),
+            category=_category_of(name),
+            freqMHz=fm,
+            freqVirtual=fm is None,
+            optUrls=[],
+            domainClass=domain_class(url),
+        ))
+    # Opt 备源线索：同名 / 同 slug 的重复条目归为主地址的备源（3.2 / 10.1）
+    by_name: dict[str, list[Candidate]] = {}
+    for c in out:
+        by_name.setdefault(c.name, []).append(c)
+    for group in by_name.values():
+        if len(group) > 1:
+            head = group[0]
+            head.optUrls = [g.url for g in group[1:]]
+    # 记录口径，便于 10.5 / 11.1 对账；不强制 assert（快照与实时清单可能有偏差）
+    _stats = {"raw_extinf": raw_count, "after_filter": len(out)}
+    C.PATHS.ensure()
+    (C.PATHS.candidates / "collector_stats.json").write_text(
+        json.dumps(_stats, ensure_ascii=False, indent=2), encoding="utf-8")
+    return out
+
+
+def collect(*, force: bool = False) -> tuple[list[Candidate], dict]:
+    """门控主入口：仅 SHA 变化才重跑 Collector → Mapper；无变化跳过并沿用快照。"""
+    sha = source_sha()
+    state_file = C.PATHS.candidates / "source_state.json"
+    C.PATHS.ensure()
+    prev = {}
+    if state_file.exists():
+        try:
+            prev = json.loads(state_file.read_text(encoding="utf-8"))
+        except ValueError:
+            prev = {}
+    changed = (sha is not None and sha != prev.get("sha")) or force
+    fallback_used = False
+    text = None
+    if changed or not prev.get("sha"):
+        text = fetch_m3u()
+        if text:
+            save_snapshot(text, sha or "unknown")
+    if not text:
+        text, snap = load_snapshot()
+        fallback_used = bool(text)
+        changed = fallback_used
+        if fallback_used:
+            sha = prev.get("sha") or snap
+    state = {"sha": sha, "checkedAt": utc_now_iso(), "fallbackUsed": fallback_used,
+             "changed": changed}
+    state_file.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
+    candidates = parse_m3u(text) if text else []
+    return candidates, state

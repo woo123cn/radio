@@ -1,0 +1,22 @@
+name: radio-cloud / weekly deep
+# 11.2：每周深度复检，完整阈值 + 全量五段流水线，生成版本产物与检测报告
+on:
+  schedule:
+    - cron: "41 5 * * 1"
+  workflow_dispatch:
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Install package
+        run: pip install -e .
+      - name: Weekly deep recheck
+        env:
+          RADIO_UPLOAD_TOKEN: ${{ secrets.RADIO_UPLOAD_TOKEN }}
+        run: python -m radio_cloud.cli weekly
