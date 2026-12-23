@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
 """Publisher（3.4 / 4.2 / 10.5 / 11.4）：
-4.2 七项校验 → radio-catalog.vN.json + latest 指针 + 检测报告 → 双轨托管：
-GitHub woo123cn/radio 的 main 分支 raw 为客户端正式源（免鉴权 GET；radio_cloud 分支保留为兼容镜像），
-资料库「收音机」目录 92BP73ry9HUBLkcKOxs9AP 为归档留痕；两轨同步失败时
-以 GitHub raw 为准并记录告警，不阻塞产物发布。
+4.2 七项校验 → radio-catalog.vN.json + latest 指针 + 检测报告 → 托管：
+GitHub woo123cn/radio 的 main 分支 raw 为客户端唯一正式源（免鉴权 GET；radio_cloud 分支保留为兼容镜像）。
+
+2026-12-23 定案：取消资料库「收音机」目录上传（原 10.5 的归档留痕），
+产物只写仓库根目录与本地过程草稿，不再有上传分支。
 版本化产物按周 / 实际变更生成，latest 由每日检测刷新（只刷 updatedAt，不递增 version）。
 """
 from __future__ import annotations
@@ -12,7 +13,6 @@ import json
 from pathlib import Path
 
 from . import config as C
-from .http import request
 from .models import Catalog, Latest, ProbeReport
 from .schema import assert_valid, dumps
 from .util import utc_now_iso
@@ -76,12 +76,10 @@ def version_for(mode: str, *, changed: bool = False) -> str:
 
 def archive(catalog: Catalog, report: ProbeReport, version: str, *,
             check_type: str = "weekly") -> dict:
-    """10.5 定案：产物 + latest + 检测报告同批归档到「收音机」目录，
-    parent_id 指向 92BP73ry9HUBLkcKOxs9AP。
+    """10.5 / 2026-12-23 定案：产物 + latest + 检测报告同批写入仓库根目录（GitHub raw 直读），
+    只写本地过程草稿与仓库正式源，不做资料库上传。
 
-    正式源：版本化 catalog 与检测报告同时写入仓库根目录（供 GitHub raw 直读）。
-    待提供参数（UPLOAD_ENDPOINT / UPLOAD_HEADERS / UPLOAD_BODY_TEMPLATE）为空时
-    由 is_configured 守卫降级：只写本地过程草稿、不发起上传。
+    返回结构：drafts（本地草稿路径）/ latest（刷新后的 latest）/ target（落盘位置说明）。
     """
     drafts = write_drafts(catalog, report, version)
     _write(ROOT / f"radio-catalog.{version}.json",
@@ -90,24 +88,10 @@ def archive(catalog: Catalog, report: ProbeReport, version: str, *,
            Path(drafts["report"]).read_text(encoding="utf-8"))
     latest = refresh_latest(version, check_type=check_type,
                             catalog=f"radio-catalog.{version}.json")
-    result = {"drafts": drafts, "latest": latest.to_json(), "uploaded": False,
-              "parentId": C.CATALOG_PARENT_ID}
-    if not C.is_configured(C.UPLOAD_ENDPOINT):
-        result["reason"] = "待提供：上传 endpoint / 请求头 / 请求体，本轮不执行上传"
-        return result
-    body = C.UPLOAD_BODY_TEMPLATE or dumps({
-        "parent_id": C.CATALOG_PARENT_ID,
-        "space_id": C.CATALOG_SPACE_ID,
-        "name": f"radio-catalog.{version}.json",
-        "content": catalog.to_json(),
-        "report": report.to_json(),
-        "latest": latest.to_json(),
-    })
-    resp, _ = request(C.UPLOAD_ENDPOINT, headers=C.UPLOAD_HEADERS, body=body)
-    if resp is not None:
-        resp.close()
-    result["uploaded"] = resp is not None
-    return result
+    return {"drafts": drafts, "latest": latest.to_json(),
+            "target": f"repo-root:radio-catalog.{version}.json+report-{version}.json+latest",
+            "uploaded": False,
+            "note": "2026-12-23 定案：不做资料库上传，产物只落 GitHub 仓库"}
 
 
 def publish(catalog: Catalog, report: ProbeReport, *, mode: str = "weekly",

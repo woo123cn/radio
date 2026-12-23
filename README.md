@@ -48,18 +48,16 @@ radio-cloud/
 └── schedules/README.md       调度说明（原 yml 已迁至 .github/workflows/）
 ```
 
-## 待提供参数（收尾时提供，全部集中在 `radio_cloud/config.py`）
+## 可选参数（集中在 `radio_cloud/config.py`）
 
-与客户端 `RemoteContract.kt` 同构：**地址 / 请求头 / 请求体留空并注释**，
-由 `is_configured()` 守卫降级，未配置时不发起请求、不上传产物。
+2026-12-23 定案（用户确认）：**取消资料库上传归档**，产物只落 GitHub 仓库（正式源 `main`），
+定时调度由仓库内 `.github/workflows` 承担。原 `UPLOAD_ENDPOINT` / `UPLOAD_HEADERS` /
+`UPLOAD_BODY_TEMPLATE` / `UPLOAD_TOKEN_ENV` 与 `SCHEDULE_PLATFORM` / `SCHEDULE_PROJECT` 已整体移除，
+`archive()` 不再有上传分支。
 
-1. **资料库产物归档**：`UPLOAD_ENDPOINT` / `UPLOAD_HEADERS` / `UPLOAD_BODY_TEMPLATE` /
-   `UPLOAD_TOKEN_ENV`（10.5 定案产物形态为上传「收音机」目录
-   `92BP73ry9HUBLkcKOxs9AP`，本轮不执行上传）。
-2. **Gitee 门控 API**：`GITEE_API_BASE` / `GITEE_TOKEN_ENV`（公开仓库可匿名）。
-3. **定时任务平台变量**：`SCHEDULE_PLATFORM` / `SCHEDULE_PROJECT`，`schedules/` 下 yml 引用。
+- **Gitee 门控 API**：`GITEE_API_BASE` / `GITEE_TOKEN_ENV`（公开仓库可匿名，留空即用默认基址匿名请求）。
 
-已定案常量（阈值、schema、目录 ID、260 条口径等）在 `config.py` 的 B 段按规范写死，
+已定案常量（阈值、schema、260 条口径等）在 `config.py` 的 B 段按规范写死，
 不随实测再定。ffmpeg / ffprobe 通过 `shutil.which` 自动探测，不硬编码路径。
 
 ## 运行方式（拿到参数、装好 ffmpeg 后）

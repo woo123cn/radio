@@ -5,15 +5,18 @@
 用户约定（2026-12-20）：「生产时先写代码，地址、请求头、请求体留空并注释，
 项目接近收尾时我再提供」。
 
+2026-12-23 定案（用户确认，不做资料库上传）：
+  原 ① 资料库产物归档参数（UPLOAD_ENDPOINT / UPLOAD_HEADERS / UPLOAD_BODY_TEMPLATE /
+  UPLOAD_TOKEN_ENV / upload_token()）与 ③ 定时任务平台变量（SCHEDULE_PLATFORM /
+  SCHEDULE_PROJECT）已整体移除；产物只落 GitHub 仓库（正式源 main），
+  定时调度由仓库内 .github/workflows 承担，不再有资料库上传分支。
+
 本文件分两类：
-  A. 待提供参数（外部地址 / 凭据 / 请求头 / 请求体）—— 一律留空并注释，
-     未配置时由 is_configured() 守卫降级，不发起请求、不上传产物。
+  A. 可选参数（外部地址 / 凭据）—— 留空走默认或匿名，由 is_configured() 判断。
   B. 已定案常量（文档 4 第 1–11 章硬约束）—— 按规范写死，不随实测再定。
 
-待提供项（收尾时提供后按实际内容匹配代码）：
-  ① 资料库产物归档：上传 endpoint / 鉴权头 / 请求体格式（10.5 归档形态）
+可选参数：
   ② Gitee 门控 API：可选 token 与自定义 API 基址（公开仓库可匿名）
-  ③ 云端定时任务平台相关变量（schedules/ 下各 yml 引用）
 ============================================================================"""
 from __future__ import annotations
 
@@ -24,18 +27,8 @@ from pathlib import Path
 
 
 # ---------------------------------------------------------------------------
-# A. 待提供参数 —— 全部留空并注释；不得在此处臆造地址、请求头或请求体
+# A. 可选参数 —— 留空走默认或匿名；不得在此处臆造地址、请求头或请求体
 # ---------------------------------------------------------------------------
-
-# ---- ① 资料库产物归档（10.5 定案：radio-catalog.vN.json + latest + 检测报告同批） ----
-# 待提供：产物上传 endpoint（Publisher 归档用）
-UPLOAD_ENDPOINT: str = ""
-# 待提供：上传请求头（鉴权等），按给定键值对原样组装
-UPLOAD_HEADERS: dict[str, str] = {}
-# 待提供：上传请求体模板 / 字段映射（拿到实际格式后再落实解析）
-UPLOAD_BODY_TEMPLATE: str = ""
-# 待提供：上传凭据（token / 密钥），建议走环境变量而非写入源码
-UPLOAD_TOKEN_ENV: str = ""
 
 # ---- ② Gitee 门控 API（11.2：pushed_at / commit SHA 变更检测） ----
 # 待提供：Gitee API 基址，留空则用公开默认地址（仅门控用，可匿名）
@@ -43,15 +36,9 @@ GITEE_API_BASE: str = ""
 # 待提供：Gitee 访问令牌（公开仓库可读，留空即匿名请求）
 GITEE_TOKEN_ENV: str = ""
 
-# ---- ③ 云端定时任务平台 ----
-# 待提供：产物归档目录的 parent_id 已定案（见 B 段），其余平台变量留空
-SCHEDULE_PLATFORM: str = ""
-# 待提供：定时任务所在的仓库 / 项目标识（schedules/ 下 yml 引用）
-SCHEDULE_PROJECT: str = ""
-
 
 def is_configured(value: str) -> bool:
-    """统一守卫：参数未提供时不得发起请求 / 上传产物（对标 RemoteContract.isConfigured）。"""
+    """统一守卫：参数未提供时不得发起请求（对标 RemoteContract.isConfigured）。"""
     return bool(value and value.strip())
 
 
@@ -70,10 +57,10 @@ GITEE_REPO = "hz805568/radio"             # 1.1 主清单仓库
 M3U_PATH = "radio1.m3u"                   # 1.1 主清单路径
 GITEE_DEFAULT_API = "https://gitee.com/api/v5"   # 公开默认基址，可被待提供参数覆盖
 
-CATALOG_PARENT_ID = "92BP73ry9HUBLkcKOxs9AP"    # 10.5 收音机目录（产物归档留痕 parent_id）
-CATALOG_SPACE_ID = "AuBX63URLDuthCSJJ5h0MP"     # 4.2 空间
+CATALOG_PARENT_ID = "92BP73ry9HUBLkcKOxs9AP"    # 历史：10.5 资料库「收音机」目录 ID；2026-12-23 起不做上传，仅留档
+CATALOG_SPACE_ID = "AuBX63URLDuthCSJJ5h0MP"     # 历史：4.2 空间 ID；同上
 
-# 3.4 双轨托管定案：GitHub raw 为客户端正式源，资料库「收音机」目录仅归档留痕。
+# 3.4 托管定案：GitHub raw 为客户端唯一正式源；2026-12-23 起取消资料库上传（不做归档留痕）。
 CATALOG_GITHUB_OWNER = "woo123cn"
 CATALOG_GITHUB_REPO = "radio"
 CATALOG_GITHUB_BRANCH = "main"       # 2026-12-23 起正式源为 main；radio_cloud 分支保留为兼容镜像
@@ -120,7 +107,7 @@ PUBLISH_VERSION_POLICY = "weekly_or_on_change"  # 11.4 版本产物按周/实际
 
 @dataclass(frozen=True)
 class Paths:
-    """过程草稿 / 快照 / 产物的本地目录；正式源推 GitHub raw、资料库归档留痕（3.4）。"""
+    """过程草稿 / 快照 / 产物的本地目录；正式源推 GitHub raw，不做资料库上传（2026-12-23 定案）。"""
     base: Path = field(default_factory=lambda: Path("runtime"))
     snapshots: Path = field(default_factory=lambda: Path("runtime/snapshots"))
     candidates: Path = field(default_factory=lambda: Path("runtime/candidates"))
@@ -148,10 +135,6 @@ def ffprobe_bin() -> str:
 
 def gitee_api_base() -> str:
     return GITEE_API_BASE.strip() or GITEE_DEFAULT_API
-
-
-def upload_token() -> str:
-    return env(UPLOAD_TOKEN_ENV)
 
 
 def gitee_token() -> str:

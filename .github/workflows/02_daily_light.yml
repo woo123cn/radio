@@ -29,8 +29,6 @@ jobs:
       - name: Install package
         run: pip install -e .
       - name: Daily light recheck
-        env:
-          RADIO_UPLOAD_TOKEN: ${{ secrets.RADIO_UPLOAD_TOKEN }}   # 可选：上传 endpoint 未配置时降级为只写仓库
         run: python -m radio_cloud.cli daily
       - name: Commit refreshed latest to main
         run: |

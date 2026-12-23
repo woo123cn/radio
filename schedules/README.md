@@ -14,5 +14,5 @@
 - 三个工作流均可 `workflow_dispatch` 手动触发（GitHub Actions 页面或 API）。
 - 正式源分支为 `main`（`https://raw.githubusercontent.com/woo123cn/radio/main/latest`）；每次提交 `main` 后工作流会把同一提交强制同步到 `radio_cloud` 分支作兼容镜像。
 - 推送回仓库使用 Actions 内置 `GITHUB_TOKEN`（工作流已声明 `permissions: contents: write`），无需 PAT。
-- 可选 secrets：`RADIO_GITEE_TOKEN`（Gitee 门控，公开仓库可匿名留空）、`RADIO_UPLOAD_TOKEN`（资料库归档上传，`UPLOAD_ENDPOINT` 未配置时自动降级只写仓库）。
+- 可选 secrets：`RADIO_GITEE_TOKEN`（Gitee 门控，公开仓库可匿名留空）。资料库上传归档已于 2026-12-23 取消，`RADIO_UPLOAD_TOKEN` 不再使用。
 - 原 `schedules/*.yml` 因不在 `.github/workflows/` 且位于非默认分支从未被 GitHub 识别，已删除并在 `.github/workflows/` 重建。
