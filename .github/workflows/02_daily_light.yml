@@ -1,0 +1,51 @@
+name: radio-cloud / daily light
+
+# 11.2 / 11.4：每日轻量复检（连通性 + 短时声音采样），只刷新 latest.updatedAt，不递增 version
+on:
+  schedule:
+    - cron: "23 4 * * *"      # UTC 04:23 = 北京时间 12:23
+  workflow_dispatch:
+
+permissions:
+  contents: write               # 允许 GITHUB_TOKEN 把刷新后的 latest 提交回 main
+
+concurrency:
+  group: radio-cloud-publish
+  cancel-in-progress: false
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Install package
+        run: pip install -e .
+      - name: Daily light recheck
+        env:
+          RADIO_UPLOAD_TOKEN: ${{ secrets.RADIO_UPLOAD_TOKEN }}   # 可选：上传 endpoint 未配置时降级为只写仓库
+        run: python -m radio_cloud.cli daily
+      - name: Commit refreshed latest to main
+        run: |
+          set -e
+          git config user.name "radio-cloud-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          echo "--- latest after daily ---"
+          cat latest
+          if git diff --quiet -- latest; then
+            echo "latest 无变化，跳过提交"
+          else
+            git add latest
+            git commit -m "chore(cloud): daily light refresh latest [skip ci]"
+            git push origin HEAD:main
+          fi
+      - name: Sync radio_cloud mirror branch
+        run: |
+          git push --force origin HEAD:refs/heads/radio_cloud || echo "::warning::radio_cloud 镜像分支同步失败（不阻塞 main 正式源）"

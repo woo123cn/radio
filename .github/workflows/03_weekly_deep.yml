@@ -1,0 +1,51 @@
+name: radio-cloud / weekly deep
+
+# 11.2 / 11.4：每周深度复检（完整阈值 + 全量五段流水线），生成版本化产物与检测报告并提交回 main
+on:
+  schedule:
+    - cron: "41 5 * * 1"      # UTC 周一 05:41 = 北京时间周一 13:41
+  workflow_dispatch:
+
+permissions:
+  contents: write               # 允许 GITHUB_TOKEN 提交版本化产物
+
+concurrency:
+  group: radio-cloud-publish
+  cancel-in-progress: false
+
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Install package
+        run: pip install -e .
+      - name: Weekly deep recheck
+        env:
+          RADIO_UPLOAD_TOKEN: ${{ secrets.RADIO_UPLOAD_TOKEN }}   # 可选：上传 endpoint 未配置时降级为只写仓库
+        run: python -m radio_cloud.cli weekly
+      - name: Commit release artifacts to main
+        run: |
+          set -e
+          git config user.name "radio-cloud-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          echo "--- latest after weekly ---"
+          cat latest
+          git add latest radio-catalog.*.json report-*.json
+          if git diff --cached --quiet; then
+            echo "产物无变化，跳过提交"
+          else
+            git commit -m "chore(cloud): weekly deep recheck publish artifacts [skip ci]"
+            git push origin HEAD:main
+          fi
+      - name: Sync radio_cloud mirror branch
+        run: |
+          git push --force origin HEAD:refs/heads/radio_cloud || echo "::warning::radio_cloud 镜像分支同步失败（不阻塞 main 正式源）"
