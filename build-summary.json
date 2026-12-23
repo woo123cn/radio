@@ -1,0 +1,32 @@
+{
+  "productionReady": true,
+  "probeExecuted": true,
+  "probeMode": "full(light-sweep+deep-confirm)",
+  "version": "v20261222",
+  "catalogFile": "radio-catalog.v20261222.json",
+  "catalogBytes": 123666,
+  "elapsedSeconds": 598.8,
+  "sourceState": {
+    "sha": "cc7f5816725fa32a6ec155afbe4d05587676f82d",
+    "checkedAt": "2026-12-22T04:27:10+00:00",
+    "fallbackUsed": true,
+    "changed": true
+  },
+  "rawExtinf": 277,
+  "amSwRemoved": 17,
+  "candidates": 260,
+  "lightDecodable": 165,
+  "finalChannels": 131,
+  "passed": 130,
+  "degraded": 1,
+  "rejected": 129,
+  "treeRoots": 13,
+  "treeSecondLevelNodes": 47,
+  "streamsTotal": 131,
+  "schemaErrors": [],
+  "latest": {
+    "version": "v20261222",
+    "catalog": "radio-catalog.v20261222.json",
+    "updatedAt": "2026-12-22T04:37:09+00:00"
+  }
+}
