@@ -53,6 +53,10 @@ def env(name: str) -> str:
 
 SCHEMA_NAME = "radio-catalog/v1"          # 3.3 catalog schema（定案）
 SOURCE_NAME = "radio1.m3u"                # 1.1 主清单文件名
+# 补充源清单（2026-12-24 定案）：仓库根目录人工维护的 JSON，Collector 与主清单合并去重，
+# 与主清单同口径走 Probe → Grader → Mapper → Publisher；不改变上游 radio1.m3u 与 catalog schema。
+SUPPLEMENT_FILENAME = "radio-supplement.json"
+SUPPLEMENT_PATH = Path(__file__).resolve().parent.parent / SUPPLEMENT_FILENAME
 GITEE_REPO = "hz805568/radio"             # 1.1 主清单仓库
 M3U_PATH = "radio1.m3u"                   # 1.1 主清单路径
 GITEE_DEFAULT_API = "https://gitee.com/api/v5"   # 公开默认基址，可被待提供参数覆盖

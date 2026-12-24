@@ -162,6 +162,75 @@ def parse_m3u(text: str) -> list[Candidate]:
     return out
 
 
+def load_supplement() -> list[Candidate]:
+    """补充源清单（config.SUPPLEMENT_PATH）：人工维护的补充条目，与主清单同口径进入候选池。
+
+    只做格式归一（URL 归一化 / 剔 AM-SW / FM 解析 / 域名分类），不做有效性判断；
+    文件缺失或格式错误时返回空列表，不影响主清单与断供兜底。
+    """
+    path = C.SUPPLEMENT_PATH
+    if not path.exists():
+        return []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    entries = data.get("entries") if isinstance(data, dict) else data
+    if not isinstance(entries, list):
+        return []
+    out: list[Candidate] = []
+    for item in entries:
+        if not isinstance(item, dict):
+            continue
+        name = str(item.get("name") or "").strip()
+        url = normalize_url(str(item.get("url") or ""))
+        if not name or not url or is_am_sw(name):
+            continue
+        province = str(item.get("province") or "").strip() or _province_of(name)
+        category = str(item.get("category") or "").strip() or _category_of(name)
+        fm = item.get("freqMHz")
+        try:
+            fm = round(float(fm), 1) if fm is not None else None
+        except (TypeError, ValueError):
+            fm = None
+        if fm is None or not (C.FM_PARSE_MIN_MHZ <= fm <= C.FM_PARSE_MAX_MHZ):
+            fm = _explicit_fm(name) or parse_fm_from_name(name)
+        opt_urls: list[str] = []
+        for raw in item.get("optUrls") or []:
+            u = normalize_url(str(raw))
+            if u and u != url and u not in opt_urls:
+                opt_urls.append(u)
+        label = str(item.get("shortLabel") or "").strip() or None
+        out.append(Candidate(
+            id="",
+            name=name,
+            url=url,
+            province=province,
+            category=category,
+            freqMHz=fm,
+            freqVirtual=fm is None,
+            optUrls=opt_urls,
+            domainClass=domain_class(url),
+            shortLabel=label,
+        ))
+    return out
+
+
+def merge_supplement(candidates: list[Candidate]) -> tuple[list[Candidate], int]:
+    """主清单候选 + 补充源合并：按归一化 URL 去重，补充条目 ID 沿用 unique_id 保证唯一。"""
+    used_urls = {c.url for c in candidates}
+    used_ids = {c.id for c in candidates}
+    added = 0
+    for c in load_supplement():
+        if c.url in used_urls:
+            continue
+        c.id = unique_id(c.url, used_ids)
+        used_urls.add(c.url)
+        candidates.append(c)
+        added += 1
+    return candidates, added
+
+
 def collect(*, force: bool = False) -> tuple[list[Candidate], dict]:
     """门控主入口：仅 SHA 变化才重跑 Collector → Mapper；无变化跳过并沿用快照。"""
     sha = source_sha()
@@ -189,8 +258,17 @@ def collect(*, force: bool = False) -> tuple[list[Candidate], dict]:
         if fallback_used:
             sha = sha or prev.get("sha") or snap
     changed = bool(need_fetch and not fallback_used and text)
-    state = {"sha": sha, "checkedAt": utc_now_iso(), "fallbackUsed": fallback_used,
-             "changed": changed}
-    state_file.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
     candidates = parse_m3u(text) if text else []
+    candidates, supplement_added = merge_supplement(candidates)
+    state = {"sha": sha, "checkedAt": utc_now_iso(), "fallbackUsed": fallback_used,
+             "changed": changed, "supplementAdded": supplement_added}
+    state_file.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
+    # 回写对账口径（主清单过滤后 + 补充源合并后），便于 gate / 11.1 对账
+    stats_file = C.PATHS.candidates / "collector_stats.json"
+    try:
+        stats = json.loads(stats_file.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        stats = {}
+    stats.update({"merged_total": len(candidates), "supplement_added": supplement_added})
+    stats_file.write_text(json.dumps(stats, ensure_ascii=False, indent=2), encoding="utf-8")
     return candidates, state

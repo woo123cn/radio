@@ -48,6 +48,7 @@ class Candidate:
     optUrls: list[str] = field(default_factory=list)   # Opt 备源线索
     domainClass: str = ""         # 5 类域名，供 10.5 分层抽样
     amsw: bool = False             # 17 条 AM / SW 标记（源头剔除，不进候选池）
+    shortLabel: str | None = None  # 补充源可选显式短标签；空则由名称自动截取
 
     def to_json(self) -> dict:
         return asdict(self)

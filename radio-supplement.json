@@ -1,0 +1,20 @@
+{
+  "schema": "radio-supplement/v1",
+  "updatedAt": "2026-12-24",
+  "note": "云端流水线补充源清单：Collector 读取后与主清单（Gitee radio1.m3u）合并去重，统一走 Probe -> Grader -> Mapper -> Publisher，不修改上游清单与 catalog schema。字段：name / shortLabel / province / category / freqMHz / url / optUrls。客户端按名称关键词归类，音乐台名称需含「音乐」。",
+  "entries": [
+    {
+      "name": "上海动感101音乐广播 FM101.7",
+      "shortLabel": "上海动感101",
+      "province": "上海",
+      "category": "音乐",
+      "freqMHz": 101.7,
+      "url": "http://ls.qingting.fm/live/274.m3u8",
+      "optUrls": [
+        "http://ls-hw.qtfm.cn/live/274/64k.m3u8",
+        "http://lhttp.qingting.fm/live/274/64k.mp3"
+      ],
+      "note": "上海广播电视台流行音乐广播（动感101）FM101.7，蜻蜓 id=274；主源 HLS(AAC 64k)，备源 .ts 切片 HLS 与 MP3 直连"
+    }
+  ]
+}

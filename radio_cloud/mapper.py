@@ -63,7 +63,7 @@ def build(candidates: list[Candidate], evidences: dict[str, ProbeEvidence]) -> C
         labels[pid] = c.province
         labels[cid] = c.category
         channels.append(Channel(
-            id=c.id, name=c.name, shortLabel=short_label(c.name),
+            id=c.id, name=c.name, shortLabel=short_label(c.shortLabel or c.name),
             program=None, favicon=None,          # 3.2 缺失用空占位，不阻塞播放
             freqMHz=c.freqMHz if c.freqMHz is not None else 0.0,
             path=[pid, cid, c.id], order=i,

@@ -29,6 +29,7 @@
 ```
 radio-cloud/
 ├── config.example.env         待提供参数样例
+├── radio-supplement.json      补充源清单（与主清单合并去重，仓库根目录）
 ├── pyproject.toml            打包配置
 ├── requirements.txt
 ├── radio_cloud/
@@ -59,6 +60,21 @@ radio-cloud/
 
 已定案常量（阈值、schema、260 条口径等）在 `config.py` 的 B 段按规范写死，
 不随实测再定。ffmpeg / ffprobe 通过 `shutil.which` 自动探测，不硬编码路径。
+
+## 补充源清单（radio-supplement.json）
+
+主清单（Gitee `hz805568/radio` 的 `radio1.m3u`）不便改动时，在仓库根目录 `radio-supplement.json`
+维护补充源：`Collector.collect()` 在解析主清单（或断供快照）后调用 `merge_supplement()`，
+按归一化 URL 去重合并，再与主清单候选一起走 `Probe → Grader → Mapper → Publisher`。
+补充条目只做格式归一，不跳过检测；`sample / full / daily / weekly / gate` 全部生效，
+不修改上游清单、`catalog schema` 与 `source: radio1.m3u` 字段。补充文件缺失或格式错误时自动忽略，
+不影响主清单与 11.3 断供兜底。`collector_stats.json` 追加 `merged_total` / `supplement_added`，
+`source_state.json` 追加 `supplementAdded` 便于对账。
+
+条目字段：`name`（客户端按名称关键词归类，音乐台名称须含「音乐」）/ `shortLabel`（可选，≤8 字）/
+`province` / `category` / `freqMHz` / `url`（主源）/ `optUrls`（备源列表，按顺序挂入 `streams[]` 低优先级）。
+
+当前条目：上海动感101音乐广播 FM101.7（蜻蜓 id=274，主源 HLS + .ts HLS / MP3 两条备源）。
 
 ## 运行方式（拿到参数、装好 ffmpeg 后）
 

@@ -66,9 +66,15 @@ def keep(candidates: list[Candidate], evidences: dict[str, ProbeEvidence],
     return kept, kept_ev
 
 
+def _is_hls(url: str) -> bool:
+    """按 URL 路径判断 HLS（忽略 ?aac 等查询串）；备源的 .ts / .mp3 直连不误标 hls。"""
+    return (url or "").split("?", 1)[0].lower().endswith(".m3u8")
+
+
 def streams_for(c: Candidate, ev: ProbeEvidence) -> list[Stream]:
     """3.2 / 10.2：主 / 备地址 + priority；degraded 优先挂备用流。"""
-    out = [Stream(url=c.url, priority=0, hls=c.url.endswith(".m3u8"))]
+    out = [Stream(url=c.url, priority=0, hls=_is_hls(c.url))]
     for i, u in enumerate(c.optUrls, start=1):
-        out.append(Stream(url=u, priority=i + (0 if ev.grade == "degraded" else 1)))
+        out.append(Stream(url=u, priority=i + (0 if ev.grade == "degraded" else 1),
+                          hls=_is_hls(u)))
     return sorted(out, key=lambda s: s.priority)
