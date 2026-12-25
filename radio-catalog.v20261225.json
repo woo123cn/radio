@@ -1,6 +1,6 @@
 {
   "schema": "radio-catalog/v1",
-  "generatedAt": "2026-12-25T06:38:21+00:00",
+  "generatedAt": "2026-12-25T09:39:52+00:00",
   "source": "radio1.m3u",
   "dial": {
     "minMHz": 88,
@@ -32,7 +32,6 @@
             "1308",
             "1676",
             "3400408",
-            "4592896",
             "5359760",
             "1291",
             "2216385",
@@ -40,7 +39,6 @@
             "1140",
             "2669405",
             "1840",
-            "2811",
             "4973",
             "5079921",
             "86747",
@@ -51,7 +49,6 @@
             "64-24",
             "88931",
             "1272",
-            "2780",
             "4900",
             "80793"
           ]
@@ -63,7 +60,8 @@
           "channels": [
             "23867",
             "1668",
-            "index-11"
+            "index-11",
+            "2812"
           ]
         },
         {
@@ -81,8 +79,8 @@
             "1158",
             "1273",
             "4921",
+            "1274",
             "4937",
-            "1934",
             "1937",
             "hxfh",
             "hyhq",
@@ -93,6 +91,7 @@
             "1263",
             "4237",
             "2915753",
+            "4018",
             "3545693",
             "4976",
             "1286",
@@ -115,6 +114,7 @@
             "23859",
             "5057",
             "64k",
+            "23865",
             "1185",
             "52710",
             "64-23"
@@ -126,12 +126,12 @@
           "shortLabel": "新闻",
           "channels": [
             "275",
-            "2218711",
+            "23873",
             "3400403",
-            "2777",
+            "2218711",
             "3701149",
-            "5876899",
             "88933",
+            "2702863",
             "4974",
             "24173",
             "23861",
@@ -153,8 +153,7 @@
           "label": "汽车",
           "shortLabel": "汽车",
           "channels": [
-            "1211",
-            "1936"
+            "1211"
           ]
         },
         {
@@ -170,7 +169,6 @@
           "label": "故事",
           "shortLabel": "故事",
           "channels": [
-            "4956",
             "1672"
           ]
         }
@@ -219,7 +217,8 @@
           "label": "音乐",
           "shortLabel": "音乐",
           "channels": [
-            "64-7"
+            "64-7",
+            "647"
           ]
         },
         {
@@ -236,6 +235,7 @@
           "label": "交通",
           "shortLabel": "交通",
           "channels": [
+            "1500",
             "64-6"
           ]
         },
@@ -357,14 +357,6 @@
           ]
         },
         {
-          "id": "p-河北-c-交通",
-          "label": "交通",
-          "shortLabel": "交通",
-          "channels": [
-            "1646"
-          ]
-        },
-        {
           "id": "p-河北-c-音乐",
           "label": "音乐",
           "shortLabel": "音乐",
@@ -447,9 +439,7 @@
           "label": "综合",
           "shortLabel": "综合",
           "channels": [
-            "1756",
-            "1757",
-            "1754"
+            "1756"
           ]
         },
         {
@@ -627,39 +617,6 @@
       ]
     },
     {
-      "id": "p-新疆",
-      "label": "新疆",
-      "shortLabel": "新疆",
-      "children": [
-        {
-          "id": "p-新疆-c-综合",
-          "label": "综合",
-          "shortLabel": "综合",
-          "channels": [
-            "1909",
-            "1903"
-          ]
-        },
-        {
-          "id": "p-新疆-c-交通",
-          "label": "交通",
-          "shortLabel": "交通",
-          "channels": [
-            "1910",
-            "78923"
-          ]
-        },
-        {
-          "id": "p-新疆-c-新闻",
-          "label": "新闻",
-          "shortLabel": "新闻",
-          "channels": [
-            "1902"
-          ]
-        }
-      ]
-    },
-    {
       "id": "p-山东",
       "label": "山东",
       "shortLabel": "山东",
@@ -699,6 +656,72 @@
       ]
     },
     {
+      "id": "p-北京",
+      "label": "北京",
+      "shortLabel": "北京",
+      "children": [
+        {
+          "id": "p-北京-c-音乐",
+          "label": "音乐",
+          "shortLabel": "音乐",
+          "channels": [
+            "2131011",
+            "332",
+            "64"
+          ]
+        },
+        {
+          "id": "p-北京-c-文艺",
+          "label": "文艺",
+          "shortLabel": "文艺",
+          "channels": [
+            "333",
+            "64-3"
+          ]
+        },
+        {
+          "id": "p-北京-c-新闻",
+          "label": "新闻",
+          "shortLabel": "新闻",
+          "channels": [
+            "339"
+          ]
+        },
+        {
+          "id": "p-北京-c-交通",
+          "label": "交通",
+          "shortLabel": "交通",
+          "channels": [
+            "336",
+            "64-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-新疆",
+      "label": "新疆",
+      "shortLabel": "新疆",
+      "children": [
+        {
+          "id": "p-新疆-c-新闻",
+          "label": "新闻",
+          "shortLabel": "新闻",
+          "channels": [
+            "1902"
+          ]
+        },
+        {
+          "id": "p-新疆-c-综合",
+          "label": "综合",
+          "shortLabel": "综合",
+          "channels": [
+            "1903"
+          ]
+        }
+      ]
+    },
+    {
       "id": "p-青海",
       "label": "青海",
       "shortLabel": "青海",
@@ -717,40 +740,6 @@
           "shortLabel": "经济",
           "channels": [
             "5008"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "p-北京",
-      "label": "北京",
-      "shortLabel": "北京",
-      "children": [
-        {
-          "id": "p-北京-c-音乐",
-          "label": "音乐",
-          "shortLabel": "音乐",
-          "channels": [
-            "332",
-            "64"
-          ]
-        },
-        {
-          "id": "p-北京-c-文艺",
-          "label": "文艺",
-          "shortLabel": "文艺",
-          "channels": [
-            "333",
-            "64-3"
-          ]
-        },
-        {
-          "id": "p-北京-c-交通",
-          "label": "交通",
-          "shortLabel": "交通",
-          "channels": [
-            "336",
-            "64-2"
           ]
         }
       ]
@@ -825,14 +814,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 561,
-        "firstFrameMs": 2221,
-        "rmsDb": -24.4,
-        "peakDb": -9.6,
+        "ttfbMs": 584,
+        "firstFrameMs": 2773,
+        "rmsDb": -20.2,
+        "peakDb": -10.1,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -859,14 +848,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 587,
-        "firstFrameMs": 1614,
-        "rmsDb": -23.4,
-        "peakDb": -10.7,
-        "silentRatio": 0.053,
+        "ttfbMs": 581,
+        "firstFrameMs": 2395,
+        "rmsDb": -22.4,
+        "peakDb": -9.3,
+        "silentRatio": 0.007,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -900,14 +889,48 @@
         }
       ],
       "probe": {
-        "ttfbMs": 464,
-        "firstFrameMs": 1786,
-        "rmsDb": -18.2,
-        "peakDb": -5.7,
+        "ttfbMs": 406,
+        "firstFrameMs": 2006,
+        "rmsDb": -18.7,
+        "peakDb": -5.6,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
+        "consecutiveFailures": 0
+      }
+    },
+    "647": {
+      "id": "647",
+      "name": "重庆音乐广播 FM88.1",
+      "shortLabel": "重庆音乐广播FM",
+      "program": null,
+      "favicon": null,
+      "freqMHz": 88.11,
+      "path": [
+        "p-重庆",
+        "p-重庆-c-音乐",
+        "647"
+      ],
+      "order": 3,
+      "streams": [
+        {
+          "url": "http://ls.qingting.fm/live/647.m3u8",
+          "codec": "MP3",
+          "bitrateKbps": 128,
+          "priority": 0,
+          "hls": true
+        }
+      ],
+      "probe": {
+        "ttfbMs": 541,
+        "firstFrameMs": 1621,
+        "rmsDb": -16.1,
+        "peakDb": -5.9,
+        "silentRatio": 0.0,
+        "checks": 3,
+        "grade": "pass",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -923,7 +946,7 @@
         "p-其他-c-交通",
         "2785094"
       ],
-      "order": 3,
+      "order": 4,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/2785094.m3u8",
@@ -934,14 +957,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 565,
-        "firstFrameMs": 1872,
-        "rmsDb": -18.5,
-        "peakDb": -8.6,
-        "silentRatio": 0.0,
+        "ttfbMs": 566,
+        "firstFrameMs": 1621,
+        "rmsDb": -21.5,
+        "peakDb": -8.8,
+        "silentRatio": 0.013,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -957,7 +980,7 @@
         "p-海南-c-新闻",
         "1861"
       ],
-      "order": 4,
+      "order": 5,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1861.m3u8",
@@ -968,14 +991,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 1605,
-        "firstFrameMs": 3464,
-        "rmsDb": -30.8,
+        "ttfbMs": 555,
+        "firstFrameMs": 1887,
+        "rmsDb": -25.7,
         "peakDb": -15.1,
-        "silentRatio": 0.147,
+        "silentRatio": 0.013,
         "checks": 3,
-        "grade": "degraded",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "grade": "pass",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -991,7 +1014,7 @@
         "p-云南-c-经济",
         "1927"
       ],
-      "order": 5,
+      "order": 6,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1927.m3u8",
@@ -1002,48 +1025,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 1564,
-        "firstFrameMs": 1547,
-        "rmsDb": -22.0,
-        "peakDb": -9.5,
+        "ttfbMs": 545,
+        "firstFrameMs": 2381,
+        "rmsDb": -22.3,
+        "peakDb": -7.0,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
-        "consecutiveFailures": 0
-      }
-    },
-    "1275": {
-      "id": "1275",
-      "name": "珠海电台交通音乐875",
-      "shortLabel": "珠海电台交通音乐",
-      "program": null,
-      "favicon": null,
-      "freqMHz": 88.8,
-      "path": [
-        "p-其他",
-        "p-其他-c-交通",
-        "1275"
-      ],
-      "order": 6,
-      "streams": [
-        {
-          "url": "http://ls.qingting.fm/live/1275.m3u8",
-          "codec": "MP3",
-          "bitrateKbps": 128,
-          "priority": 0,
-          "hls": true
-        }
-      ],
-      "probe": {
-        "ttfbMs": 548,
-        "firstFrameMs": 5330,
-        "rmsDb": -32.1,
-        "peakDb": -12.2,
-        "silentRatio": 0.0,
-        "checks": 3,
-        "grade": "degraded",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1053,7 +1042,7 @@
       "shortLabel": "温州经济生活广播",
       "program": null,
       "favicon": null,
-      "freqMHz": 88.81,
+      "freqMHz": 88.8,
       "path": [
         "p-其他",
         "p-其他-c-经济",
@@ -1070,14 +1059,48 @@
         }
       ],
       "probe": {
-        "ttfbMs": 618,
-        "firstFrameMs": 1532,
-        "rmsDb": -15.6,
-        "peakDb": -3.4,
+        "ttfbMs": 608,
+        "firstFrameMs": 3979,
+        "rmsDb": -14.9,
+        "peakDb": -4.1,
+        "silentRatio": 0.0,
+        "checks": 3,
+        "grade": "degraded",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
+        "consecutiveFailures": 0
+      }
+    },
+    "1275": {
+      "id": "1275",
+      "name": "珠海电台交通音乐875",
+      "shortLabel": "珠海电台交通音乐",
+      "program": null,
+      "favicon": null,
+      "freqMHz": 88.81,
+      "path": [
+        "p-其他",
+        "p-其他-c-交通",
+        "1275"
+      ],
+      "order": 8,
+      "streams": [
+        {
+          "url": "http://ls.qingting.fm/live/1275.m3u8",
+          "codec": "MP3",
+          "bitrateKbps": 128,
+          "priority": 0,
+          "hls": true
+        }
+      ],
+      "probe": {
+        "ttfbMs": 595,
+        "firstFrameMs": 1703,
+        "rmsDb": -32.2,
+        "peakDb": -8.9,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1093,7 +1116,7 @@
         "p-河北-c-生活",
         "4867"
       ],
-      "order": 8,
+      "order": 9,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4867.m3u8",
@@ -1104,14 +1127,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 553,
-        "firstFrameMs": 1520,
-        "rmsDb": -25.1,
-        "peakDb": -10.1,
-        "silentRatio": 0.16,
+        "ttfbMs": 570,
+        "firstFrameMs": 1637,
+        "rmsDb": -23.6,
+        "peakDb": -10.6,
+        "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1127,7 +1150,7 @@
         "p-其他-c-交通",
         "1307"
       ],
-      "order": 9,
+      "order": 10,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1307.m3u8",
@@ -1138,14 +1161,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 556,
-        "firstFrameMs": 1556,
-        "rmsDb": -16.0,
-        "peakDb": -4.0,
+        "ttfbMs": 1651,
+        "firstFrameMs": 1618,
+        "rmsDb": -14.5,
+        "peakDb": -3.7,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1161,7 +1184,7 @@
         "p-其他-c-交通",
         "1308"
       ],
-      "order": 10,
+      "order": 11,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1308.m3u8",
@@ -1172,14 +1195,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 536,
-        "firstFrameMs": 1480,
-        "rmsDb": -14.6,
-        "peakDb": -3.0,
-        "silentRatio": 0.047,
+        "ttfbMs": 586,
+        "firstFrameMs": 1625,
+        "rmsDb": -14.3,
+        "peakDb": -2.9,
+        "silentRatio": 0.027,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1195,7 +1218,7 @@
         "p-其他-c-交通",
         "1676"
       ],
-      "order": 11,
+      "order": 12,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1676.m3u8",
@@ -1206,14 +1229,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 570,
-        "firstFrameMs": 1726,
-        "rmsDb": -15.2,
-        "peakDb": -2.4,
+        "ttfbMs": 573,
+        "firstFrameMs": 1755,
+        "rmsDb": -14.2,
+        "peakDb": -1.5,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1229,7 +1252,7 @@
         "p-江苏-c-音乐",
         "live-2"
       ],
-      "order": 12,
+      "order": 13,
       "streams": [
         {
           "url": "http://lzlive.vojs.cn/jAmO6Ng/92/live.m3u8",
@@ -1240,14 +1263,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 725,
-        "firstFrameMs": 1972,
-        "rmsDb": -16.6,
-        "peakDb": -3.0,
-        "silentRatio": 0.107,
+        "ttfbMs": 542,
+        "firstFrameMs": 1691,
+        "rmsDb": -13.7,
+        "peakDb": -3.2,
+        "silentRatio": 0.007,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1257,13 +1280,13 @@
       "shortLabel": "西寧交通频率",
       "program": null,
       "favicon": null,
-      "freqMHz": 90.5,
+      "freqMHz": 90.33,
       "path": [
         "p-其他",
         "p-其他-c-交通",
         "3400408"
       ],
-      "order": 13,
+      "order": 14,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/3400408.m3u8",
@@ -1274,14 +1297,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 559,
-        "firstFrameMs": 2584,
-        "rmsDb": -24.7,
-        "peakDb": -14.2,
-        "silentRatio": 0.0,
+        "ttfbMs": 1254,
+        "firstFrameMs": 1510,
+        "rmsDb": -25.0,
+        "peakDb": -13.7,
+        "silentRatio": 0.007,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1291,13 +1314,13 @@
       "shortLabel": "CRI环球资讯",
       "program": null,
       "favicon": null,
-      "freqMHz": 90.51,
+      "freqMHz": 90.5,
       "path": [
         "p-其他",
         "p-其他-c-综合",
         "905"
       ],
-      "order": 14,
+      "order": 15,
       "streams": [
         {
           "url": "http://sk.cri.cn/905.m3u8",
@@ -1308,48 +1331,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 236,
-        "firstFrameMs": 644,
-        "rmsDb": -16.0,
+        "ttfbMs": 411,
+        "firstFrameMs": 413,
+        "rmsDb": -16.3,
         "peakDb": -4.0,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
-        "consecutiveFailures": 0
-      }
-    },
-    "4592896": {
-      "id": "4592896",
-      "name": "阳泉交通广播",
-      "shortLabel": "阳泉交通广播",
-      "program": null,
-      "favicon": null,
-      "freqMHz": 90.61,
-      "path": [
-        "p-其他",
-        "p-其他-c-交通",
-        "4592896"
-      ],
-      "order": 15,
-      "streams": [
-        {
-          "url": "http://ls.qingting.fm/live/4592896.m3u8?aac",
-          "codec": "MP3",
-          "bitrateKbps": 128,
-          "priority": 0,
-          "hls": true
-        }
-      ],
-      "probe": {
-        "ttfbMs": 547,
-        "firstFrameMs": 1480,
-        "rmsDb": -22.8,
-        "peakDb": -13.3,
-        "silentRatio": 0.033,
-        "checks": 3,
-        "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1376,14 +1365,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 1583,
-        "firstFrameMs": 1519,
-        "rmsDb": -21.9,
-        "peakDb": -9.5,
+        "ttfbMs": 626,
+        "firstFrameMs": 3160,
+        "rmsDb": -20.7,
+        "peakDb": -9.4,
         "silentRatio": 0.0,
         "checks": 3,
-        "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "grade": "degraded",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1410,14 +1399,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 581,
-        "firstFrameMs": 1524,
-        "rmsDb": -22.8,
-        "peakDb": -11.1,
-        "silentRatio": 0.027,
+        "ttfbMs": 549,
+        "firstFrameMs": 1626,
+        "rmsDb": -19.8,
+        "peakDb": -8.2,
+        "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1444,14 +1433,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 622,
-        "firstFrameMs": 1600,
-        "rmsDb": -21.5,
-        "peakDb": -1.5,
-        "silentRatio": 0.007,
+        "ttfbMs": 603,
+        "firstFrameMs": 1883,
+        "rmsDb": -30.2,
+        "peakDb": -2.1,
+        "silentRatio": 0.127,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1478,14 +1467,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 625,
-        "firstFrameMs": 1554,
-        "rmsDb": -23.9,
-        "peakDb": -6.0,
+        "ttfbMs": 550,
+        "firstFrameMs": 2321,
+        "rmsDb": -13.9,
+        "peakDb": 0.0,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1512,14 +1501,48 @@
         }
       ],
       "probe": {
-        "ttfbMs": 536,
-        "firstFrameMs": 2213,
-        "rmsDb": -23.6,
-        "peakDb": -12.8,
-        "silentRatio": 0.007,
+        "ttfbMs": 1573,
+        "firstFrameMs": 2313,
+        "rmsDb": -25.1,
+        "peakDb": -12.9,
+        "silentRatio": 0.02,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
+        "consecutiveFailures": 0
+      }
+    },
+    "23873": {
+      "id": "23873",
+      "name": "太原新闻广播 FM91.2",
+      "shortLabel": "太原新闻广播FM",
+      "program": null,
+      "favicon": null,
+      "freqMHz": 91.2,
+      "path": [
+        "p-其他",
+        "p-其他-c-新闻",
+        "23873"
+      ],
+      "order": 21,
+      "streams": [
+        {
+          "url": "http://ls.qingting.fm/live/23873.m3u8",
+          "codec": "MP3",
+          "bitrateKbps": 128,
+          "priority": 0,
+          "hls": true
+        }
+      ],
+      "probe": {
+        "ttfbMs": 536,
+        "firstFrameMs": 1571,
+        "rmsDb": -23.4,
+        "peakDb": -2.2,
+        "silentRatio": 0.0,
+        "checks": 3,
+        "grade": "pass",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1529,13 +1552,13 @@
       "shortLabel": "郑州汽车广播FM",
       "program": null,
       "favicon": null,
-      "freqMHz": 91.2,
+      "freqMHz": 91.21,
       "path": [
         "p-其他",
         "p-其他-c-汽车",
         "1211"
       ],
-      "order": 21,
+      "order": 22,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1211.m3u8",
@@ -1546,14 +1569,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 541,
-        "firstFrameMs": 2790,
-        "rmsDb": -19.5,
-        "peakDb": -5.6,
-        "silentRatio": 0.0,
+        "ttfbMs": 571,
+        "firstFrameMs": 1765,
+        "rmsDb": -29.2,
+        "peakDb": -11.4,
+        "silentRatio": 0.18,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1569,7 +1592,7 @@
         "p-其他-c-综合",
         "3244137"
       ],
-      "order": 22,
+      "order": 23,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/3244137.m3u8",
@@ -1580,14 +1603,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 546,
-        "firstFrameMs": 1948,
-        "rmsDb": -30.2,
-        "peakDb": -18.6,
+        "ttfbMs": 558,
+        "firstFrameMs": 3624,
+        "rmsDb": -30.6,
+        "peakDb": -17.4,
         "silentRatio": 0.0,
         "checks": 3,
-        "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "grade": "degraded",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1603,7 +1626,7 @@
         "p-广东-c-新闻",
         "1254"
       ],
-      "order": 23,
+      "order": 24,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1254.m3u8",
@@ -1614,14 +1637,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 575,
-        "firstFrameMs": 1666,
-        "rmsDb": -21.6,
-        "peakDb": -9.3,
+        "ttfbMs": 558,
+        "firstFrameMs": 2640,
+        "rmsDb": -22.3,
+        "peakDb": -10.4,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1637,7 +1660,7 @@
         "p-广东-c-新闻",
         "64-17"
       ],
-      "order": 24,
+      "order": 25,
       "streams": [
         {
           "url": "http://live.xmcdn.com/live/245/64.m3u8",
@@ -1655,14 +1678,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 489,
-        "firstFrameMs": 2097,
-        "rmsDb": -22.0,
-        "peakDb": -9.2,
+        "ttfbMs": 430,
+        "firstFrameMs": 2265,
+        "rmsDb": -22.3,
+        "peakDb": -9.3,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1678,7 +1701,7 @@
         "p-其他-c-综合",
         "am846"
       ],
-      "order": 25,
+      "order": 26,
       "streams": [
         {
           "url": "http://sk.cri.cn/am846.m3u8",
@@ -1689,14 +1712,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 243,
-        "firstFrameMs": 430,
-        "rmsDb": -17.1,
-        "peakDb": -3.6,
-        "silentRatio": 0.027,
+        "ttfbMs": 495,
+        "firstFrameMs": 1160,
+        "rmsDb": -16.5,
+        "peakDb": -3.8,
+        "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1712,7 +1735,7 @@
         "p-贵州-c-音乐",
         "23937"
       ],
-      "order": 26,
+      "order": 27,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/23937.m3u8",
@@ -1723,14 +1746,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 534,
-        "firstFrameMs": 5007,
-        "rmsDb": -21.8,
-        "peakDb": -10.7,
+        "ttfbMs": 608,
+        "firstFrameMs": 2607,
+        "rmsDb": -21.7,
+        "peakDb": -11.0,
         "silentRatio": 0.0,
         "checks": 3,
-        "grade": "degraded",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "grade": "pass",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1746,7 +1769,7 @@
         "p-陕西-c-交通",
         "1601"
       ],
-      "order": 27,
+      "order": 28,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1601.m3u8",
@@ -1757,14 +1780,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 567,
-        "firstFrameMs": 2001,
-        "rmsDb": -15.6,
+        "ttfbMs": 546,
+        "firstFrameMs": 1835,
+        "rmsDb": -19.2,
         "peakDb": -1.7,
-        "silentRatio": 0.0,
+        "silentRatio": 0.007,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1780,7 +1803,7 @@
         "p-云南-c-交通",
         "1928"
       ],
-      "order": 28,
+      "order": 29,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1928.m3u8",
@@ -1791,14 +1814,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 662,
-        "firstFrameMs": 2486,
-        "rmsDb": -23.1,
-        "peakDb": -7.1,
+        "ttfbMs": 555,
+        "firstFrameMs": 1650,
+        "rmsDb": -23.3,
+        "peakDb": -6.7,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1814,7 +1837,7 @@
         "p-其他-c-综合",
         "1222"
       ],
-      "order": 29,
+      "order": 30,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1222.m3u8",
@@ -1825,14 +1848,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 584,
-        "firstFrameMs": 1654,
-        "rmsDb": -22.4,
-        "peakDb": -9.8,
-        "silentRatio": 0.033,
+        "ttfbMs": 542,
+        "firstFrameMs": 1847,
+        "rmsDb": -35.0,
+        "peakDb": -16.8,
+        "silentRatio": 0.007,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1848,7 +1871,7 @@
         "p-其他-c-都市",
         "1099"
       ],
-      "order": 30,
+      "order": 31,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1099.m3u8",
@@ -1859,14 +1882,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 572,
-        "firstFrameMs": 2144,
-        "rmsDb": -21.6,
-        "peakDb": -6.5,
-        "silentRatio": 0.027,
+        "ttfbMs": 568,
+        "firstFrameMs": 2689,
+        "rmsDb": -18.6,
+        "peakDb": -5.5,
+        "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1882,7 +1905,7 @@
         "p-其他-c-交通",
         "5359760"
       ],
-      "order": 31,
+      "order": 32,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/5359760.m3u8",
@@ -1893,14 +1916,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 564,
-        "firstFrameMs": 2254,
-        "rmsDb": -11.4,
+        "ttfbMs": 542,
+        "firstFrameMs": 1649,
+        "rmsDb": -12.8,
         "peakDb": 0.0,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1916,7 +1939,7 @@
         "p-甘肃-c-综合",
         "64-16"
       ],
-      "order": 32,
+      "order": 33,
       "streams": [
         {
           "url": "http://live.xmcdn.com/live/291/64.m3u8",
@@ -1927,14 +1950,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 573,
-        "firstFrameMs": 2221,
-        "rmsDb": -24.9,
-        "peakDb": -9.2,
-        "silentRatio": 0.0,
+        "ttfbMs": 451,
+        "firstFrameMs": 1543,
+        "rmsDb": -33.6,
+        "peakDb": -12.7,
+        "silentRatio": 0.067,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1950,7 +1973,7 @@
         "p-其他-c-生活",
         "33446"
       ],
-      "order": 33,
+      "order": 34,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/33446.m3u8",
@@ -1961,14 +1984,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 549,
-        "firstFrameMs": 1635,
-        "rmsDb": -17.3,
-        "peakDb": -1.9,
-        "silentRatio": 0.0,
+        "ttfbMs": 2253,
+        "firstFrameMs": 1776,
+        "rmsDb": -16.5,
+        "peakDb": -0.8,
+        "silentRatio": 0.007,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -1984,7 +2007,7 @@
         "p-其他-c-交通",
         "1291"
       ],
-      "order": 34,
+      "order": 35,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1291.m3u8",
@@ -1995,14 +2018,48 @@
         }
       ],
       "probe": {
-        "ttfbMs": 585,
-        "firstFrameMs": 2316,
-        "rmsDb": -21.0,
-        "peakDb": -9.9,
+        "ttfbMs": 1206,
+        "firstFrameMs": 4228,
+        "rmsDb": -22.1,
+        "peakDb": -10.3,
         "silentRatio": 0.0,
         "checks": 3,
+        "grade": "degraded",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
+        "consecutiveFailures": 0
+      }
+    },
+    "3400403": {
+      "id": "3400403",
+      "name": "西寧新闻频率",
+      "shortLabel": "西寧新闻频率",
+      "program": null,
+      "favicon": null,
+      "freqMHz": 92.88,
+      "path": [
+        "p-其他",
+        "p-其他-c-新闻",
+        "3400403"
+      ],
+      "order": 36,
+      "streams": [
+        {
+          "url": "http://ls.qingting.fm/live/3400403.m3u8",
+          "codec": "MP3",
+          "bitrateKbps": 128,
+          "priority": 0,
+          "hls": true
+        }
+      ],
+      "probe": {
+        "ttfbMs": 1242,
+        "firstFrameMs": 1671,
+        "rmsDb": -26.7,
+        "peakDb": -13.3,
+        "silentRatio": 0.06,
+        "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2018,7 +2075,7 @@
         "p-其他-c-交通",
         "2216385"
       ],
-      "order": 35,
+      "order": 37,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/2216385.m3u8",
@@ -2029,14 +2086,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 533,
-        "firstFrameMs": 1439,
-        "rmsDb": -14.0,
-        "peakDb": -1.7,
+        "ttfbMs": 518,
+        "firstFrameMs": 1736,
+        "rmsDb": -13.2,
+        "peakDb": -1.9,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2052,7 +2109,7 @@
         "p-其他-c-新闻",
         "2218711"
       ],
-      "order": 36,
+      "order": 38,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/2218711.m3u8",
@@ -2063,48 +2120,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 575,
-        "firstFrameMs": 1680,
-        "rmsDb": -12.9,
+        "ttfbMs": 576,
+        "firstFrameMs": 1751,
+        "rmsDb": -14.5,
         "peakDb": 0.0,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
-        "consecutiveFailures": 0
-      }
-    },
-    "1909": {
-      "id": "1909",
-      "name": "新疆私家车广播 FM92.9 (Opt-1)",
-      "shortLabel": "新疆私家车广播F",
-      "program": null,
-      "favicon": null,
-      "freqMHz": 92.92,
-      "path": [
-        "p-新疆",
-        "p-新疆-c-综合",
-        "1909"
-      ],
-      "order": 37,
-      "streams": [
-        {
-          "url": "http://ls.qingting.fm/live/1909.m3u8",
-          "codec": "MP3",
-          "bitrateKbps": 128,
-          "priority": 0,
-          "hls": true
-        }
-      ],
-      "probe": {
-        "ttfbMs": 627,
-        "firstFrameMs": 1591,
-        "rmsDb": -18.6,
-        "peakDb": -1.4,
-        "silentRatio": 0.06,
-        "checks": 3,
-        "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2120,7 +2143,7 @@
         "p-广西-c-综合",
         "1756"
       ],
-      "order": 38,
+      "order": 39,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1756.m3u8",
@@ -2131,14 +2154,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 558,
-        "firstFrameMs": 1553,
-        "rmsDb": -21.1,
-        "peakDb": -10.0,
-        "silentRatio": 0.0,
+        "ttfbMs": 569,
+        "firstFrameMs": 3454,
+        "rmsDb": -21.8,
+        "peakDb": -10.1,
+        "silentRatio": 0.007,
         "checks": 3,
-        "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "grade": "degraded",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2154,7 +2177,7 @@
         "p-浙江-c-交通",
         "4522"
       ],
-      "order": 39,
+      "order": 40,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4522.m3u8",
@@ -2165,14 +2188,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 1691,
-        "firstFrameMs": 1957,
+        "ttfbMs": 1589,
+        "firstFrameMs": 2565,
         "rmsDb": -19.9,
-        "peakDb": -8.7,
-        "silentRatio": 0.0,
+        "peakDb": -9.0,
+        "silentRatio": 0.007,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2188,7 +2211,7 @@
         "p-其他-c-综合",
         "1221"
       ],
-      "order": 40,
+      "order": 41,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1221.m3u8",
@@ -2199,48 +2222,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 569,
-        "firstFrameMs": 3616,
-        "rmsDb": -16.7,
-        "peakDb": -0.0,
-        "silentRatio": 0.0,
-        "checks": 3,
-        "grade": "degraded",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
-        "consecutiveFailures": 0
-      }
-    },
-    "3400403": {
-      "id": "3400403",
-      "name": "西寧新闻频率",
-      "shortLabel": "西寧新闻频率",
-      "program": null,
-      "favicon": null,
-      "freqMHz": 93.11,
-      "path": [
-        "p-其他",
-        "p-其他-c-新闻",
-        "3400403"
-      ],
-      "order": 41,
-      "streams": [
-        {
-          "url": "http://ls.qingting.fm/live/3400403.m3u8",
-          "codec": "MP3",
-          "bitrateKbps": 128,
-          "priority": 0,
-          "hls": true
-        }
-      ],
-      "probe": {
-        "ttfbMs": 543,
-        "firstFrameMs": 1639,
-        "rmsDb": -25.2,
-        "peakDb": -13.1,
+        "ttfbMs": 606,
+        "firstFrameMs": 2207,
+        "rmsDb": -28.3,
+        "peakDb": -3.1,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2250,7 +2239,7 @@
       "shortLabel": "西安音乐广播FM",
       "program": null,
       "favicon": null,
-      "freqMHz": 93.12,
+      "freqMHz": 93.11,
       "path": [
         "p-其他",
         "p-其他-c-音乐",
@@ -2267,14 +2256,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 1411,
-        "firstFrameMs": 1976,
-        "rmsDb": -19.4,
-        "peakDb": -7.4,
+        "ttfbMs": 533,
+        "firstFrameMs": 1660,
+        "rmsDb": -19.5,
+        "peakDb": -6.9,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2301,14 +2290,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 534,
-        "firstFrameMs": 2299,
-        "rmsDb": -21.3,
-        "peakDb": -1.3,
-        "silentRatio": 0.147,
+        "ttfbMs": 599,
+        "firstFrameMs": 1646,
+        "rmsDb": -16.8,
+        "peakDb": -0.1,
+        "silentRatio": 0.04,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2335,14 +2324,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 522,
-        "firstFrameMs": 2393,
-        "rmsDb": -28.7,
-        "peakDb": -10.7,
-        "silentRatio": 0.0,
+        "ttfbMs": 441,
+        "firstFrameMs": 2576,
+        "rmsDb": -29.6,
+        "peakDb": -5.8,
+        "silentRatio": 0.027,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2369,14 +2358,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 635,
-        "firstFrameMs": 1572,
-        "rmsDb": -22.5,
-        "peakDb": -9.9,
+        "ttfbMs": 554,
+        "firstFrameMs": 2318,
+        "rmsDb": -23.2,
+        "peakDb": -10.0,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2403,14 +2392,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 523,
-        "firstFrameMs": 1572,
-        "rmsDb": -14.5,
+        "ttfbMs": 598,
+        "firstFrameMs": 1604,
+        "rmsDb": -11.7,
         "peakDb": 0.0,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2437,14 +2426,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 1584,
-        "firstFrameMs": 1698,
-        "rmsDb": -23.4,
-        "peakDb": -11.1,
-        "silentRatio": 0.0,
+        "ttfbMs": 549,
+        "firstFrameMs": 2716,
+        "rmsDb": -23.8,
+        "peakDb": -10.4,
+        "silentRatio": 0.047,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2478,48 +2467,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 1639,
-        "firstFrameMs": 1517,
-        "rmsDb": -23.5,
-        "peakDb": -10.8,
-        "silentRatio": 0.007,
+        "ttfbMs": 634,
+        "firstFrameMs": 2352,
+        "rmsDb": -23.7,
+        "peakDb": -9.9,
+        "silentRatio": 0.033,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
-        "consecutiveFailures": 0
-      }
-    },
-    "2777": {
-      "id": "2777",
-      "name": "无锡新闻广播 FM93.7",
-      "shortLabel": "无锡新闻广播FM",
-      "program": null,
-      "favicon": null,
-      "freqMHz": 93.7,
-      "path": [
-        "p-其他",
-        "p-其他-c-新闻",
-        "2777"
-      ],
-      "order": 49,
-      "streams": [
-        {
-          "url": "http://ls.qingting.fm/live/2777.m3u8",
-          "codec": "MP3",
-          "bitrateKbps": 128,
-          "priority": 0,
-          "hls": true
-        }
-      ],
-      "probe": {
-        "ttfbMs": 648,
-        "firstFrameMs": 1553,
-        "rmsDb": -21.9,
-        "peakDb": -1.0,
-        "silentRatio": 0.087,
-        "checks": 3,
-        "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2529,13 +2484,13 @@
       "shortLabel": "保定新闻广播FM",
       "program": null,
       "favicon": null,
-      "freqMHz": 93.71,
+      "freqMHz": 93.7,
       "path": [
         "p-其他",
         "p-其他-c-新闻",
         "3701149"
       ],
-      "order": 50,
+      "order": 49,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/3701149.m3u8",
@@ -2546,14 +2501,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 540,
-        "firstFrameMs": 1558,
-        "rmsDb": -10.7,
-        "peakDb": -2.2,
+        "ttfbMs": 578,
+        "firstFrameMs": 2194,
+        "rmsDb": -18.9,
+        "peakDb": -5.9,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2563,13 +2518,13 @@
       "shortLabel": "江苏新闻广播FM",
       "program": null,
       "favicon": null,
-      "freqMHz": 93.72,
+      "freqMHz": 93.71,
       "path": [
         "p-江苏",
         "p-江苏-c-新闻",
         "4944"
       ],
-      "order": 51,
+      "order": 50,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4944.m3u8",
@@ -2580,14 +2535,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 1603,
-        "firstFrameMs": 2901,
-        "rmsDb": -15.6,
-        "peakDb": -4.8,
+        "ttfbMs": 574,
+        "firstFrameMs": 4387,
+        "rmsDb": -17.0,
+        "peakDb": -3.8,
         "silentRatio": 0.0,
         "checks": 3,
-        "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "grade": "degraded",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2603,7 +2558,7 @@
         "p-其他-c-综合",
         "1158"
       ],
-      "order": 52,
+      "order": 51,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1158.m3u8",
@@ -2614,14 +2569,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 534,
-        "firstFrameMs": 1575,
-        "rmsDb": -18.2,
-        "peakDb": -4.7,
-        "silentRatio": 0.0,
+        "ttfbMs": 1219,
+        "firstFrameMs": 1710,
+        "rmsDb": -17.3,
+        "peakDb": -4.3,
+        "silentRatio": 0.007,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2637,7 +2592,7 @@
         "p-重庆-c-都市",
         "1502"
       ],
-      "order": 53,
+      "order": 52,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1502.m3u8",
@@ -2648,14 +2603,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 564,
+        "ttfbMs": 539,
         "firstFrameMs": 1716,
-        "rmsDb": -17.1,
-        "peakDb": -6.0,
-        "silentRatio": 0.0,
+        "rmsDb": -17.8,
+        "peakDb": -5.8,
+        "silentRatio": 0.053,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2671,7 +2626,7 @@
         "p-重庆-c-都市",
         "64-8"
       ],
-      "order": 54,
+      "order": 53,
       "streams": [
         {
           "url": "http://live.xmcdn.com/live/132/64.m3u8",
@@ -2684,19 +2639,19 @@
           "url": "http://ls.qingting.fm/live/1502.m3u8",
           "codec": "MP3",
           "bitrateKbps": 128,
-          "priority": 2,
+          "priority": 1,
           "hls": true
         }
       ],
       "probe": {
-        "ttfbMs": 1108,
-        "firstFrameMs": 2146,
-        "rmsDb": -17.6,
-        "peakDb": -5.5,
-        "silentRatio": 0.0,
+        "ttfbMs": 606,
+        "firstFrameMs": 5424,
+        "rmsDb": -18.9,
+        "peakDb": -5.6,
+        "silentRatio": 0.087,
         "checks": 3,
-        "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "grade": "degraded",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2712,7 +2667,7 @@
         "p-其他-c-交通",
         "1140"
       ],
-      "order": 55,
+      "order": 54,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1140.m3u8",
@@ -2723,33 +2678,33 @@
         }
       ],
       "probe": {
-        "ttfbMs": 563,
-        "firstFrameMs": 1441,
-        "rmsDb": -15.3,
-        "peakDb": -2.6,
+        "ttfbMs": 555,
+        "firstFrameMs": 2474,
+        "rmsDb": -15.0,
+        "peakDb": -2.8,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
-    "5876899": {
-      "id": "5876899",
-      "name": "阳泉新闻综合广播",
-      "shortLabel": "阳泉新闻综合广播",
+    "88933": {
+      "id": "88933",
+      "name": "岳阳新闻综合广播",
+      "shortLabel": "岳阳新闻综合广播",
       "program": null,
       "favicon": null,
-      "freqMHz": 93.91,
+      "freqMHz": 93.93,
       "path": [
         "p-其他",
         "p-其他-c-新闻",
-        "5876899"
+        "88933"
       ],
-      "order": 56,
+      "order": 55,
       "streams": [
         {
-          "url": "http://ls.qingting.fm/live/5876899.m3u8?aac",
+          "url": "http://ls.qingting.fm/live/88933.m3u8",
           "codec": "MP3",
           "bitrateKbps": 128,
           "priority": 0,
@@ -2757,14 +2712,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 544,
-        "firstFrameMs": 2789,
-        "rmsDb": -25.5,
-        "peakDb": -13.5,
+        "ttfbMs": 1203,
+        "firstFrameMs": 1908,
+        "rmsDb": -27.7,
+        "peakDb": -15.4,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2780,7 +2735,7 @@
         "p-其他-c-综合",
         "1273"
       ],
-      "order": 57,
+      "order": 56,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1273.m3u8",
@@ -2791,33 +2746,33 @@
         }
       ],
       "probe": {
-        "ttfbMs": 567,
-        "firstFrameMs": 2182,
-        "rmsDb": -15.3,
-        "peakDb": -3.6,
+        "ttfbMs": 601,
+        "firstFrameMs": 1901,
+        "rmsDb": -14.4,
+        "peakDb": -3.2,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
-    "88933": {
-      "id": "88933",
-      "name": "岳阳新闻综合广播",
-      "shortLabel": "岳阳新闻综合广播",
+    "2702863": {
+      "id": "2702863",
+      "name": "长治新闻综合广播(幸福广播) FM94.3",
+      "shortLabel": "长治新闻综合广播",
       "program": null,
       "favicon": null,
-      "freqMHz": 94.25,
+      "freqMHz": 94.3,
       "path": [
         "p-其他",
         "p-其他-c-新闻",
-        "88933"
+        "2702863"
       ],
-      "order": 58,
+      "order": 57,
       "streams": [
         {
-          "url": "http://ls.qingting.fm/live/88933.m3u8",
+          "url": "http://ls.qingting.fm/live/2702863.m3u8",
           "codec": "MP3",
           "bitrateKbps": 128,
           "priority": 0,
@@ -2825,14 +2780,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 1195,
-        "firstFrameMs": 1346,
-        "rmsDb": -25.4,
-        "peakDb": -14.7,
+        "ttfbMs": 572,
+        "firstFrameMs": 3435,
+        "rmsDb": -31.0,
+        "peakDb": -14.1,
         "silentRatio": 0.0,
         "checks": 3,
-        "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "grade": "degraded",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2848,7 +2803,7 @@
         "p-其他-c-综合",
         "4921"
       ],
-      "order": 59,
+      "order": 58,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4921.m3u8",
@@ -2859,14 +2814,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 572,
-        "firstFrameMs": 1616,
-        "rmsDb": -31.7,
-        "peakDb": -14.9,
+        "ttfbMs": 565,
+        "firstFrameMs": 1953,
+        "rmsDb": -29.5,
+        "peakDb": -10.6,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2882,7 +2837,7 @@
         "p-海南-c-音乐",
         "4878"
       ],
-      "order": 60,
+      "order": 59,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4878.m3u8",
@@ -2893,14 +2848,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 568,
-        "firstFrameMs": 2355,
-        "rmsDb": -23.5,
-        "peakDb": -13.4,
+        "ttfbMs": 569,
+        "firstFrameMs": 2004,
+        "rmsDb": -24.0,
+        "peakDb": -13.7,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2916,7 +2871,7 @@
         "p-其他-c-新闻",
         "4974"
       ],
-      "order": 61,
+      "order": 60,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4974.m3u8",
@@ -2927,14 +2882,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 1211,
-        "firstFrameMs": 1717,
-        "rmsDb": -22.5,
-        "peakDb": -1.8,
-        "silentRatio": 0.2,
+        "ttfbMs": 633,
+        "firstFrameMs": 1810,
+        "rmsDb": -11.8,
+        "peakDb": -0.6,
+        "silentRatio": 0.013,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2950,7 +2905,7 @@
         "p-贵州-c-新闻",
         "23933"
       ],
-      "order": 62,
+      "order": 61,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/23933.m3u8",
@@ -2961,14 +2916,48 @@
         }
       ],
       "probe": {
-        "ttfbMs": 562,
-        "firstFrameMs": 2542,
-        "rmsDb": -26.0,
-        "peakDb": -7.7,
-        "silentRatio": 0.0,
+        "ttfbMs": 584,
+        "firstFrameMs": 1641,
+        "rmsDb": -25.3,
+        "peakDb": -11.8,
+        "silentRatio": 0.127,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
+        "consecutiveFailures": 0
+      }
+    },
+    "index-11": {
+      "id": "index-11",
+      "name": "CNR 经济之声 (Opt-2)",
+      "shortLabel": "CNR经济之声(",
+      "program": null,
+      "favicon": null,
+      "freqMHz": 94.74,
+      "path": [
+        "p-其他",
+        "p-其他-c-经济",
+        "index-11"
+      ],
+      "order": 62,
+      "streams": [
+        {
+          "url": "http://ngcdn002.cnr.cn/live/jjzs/index.m3u8",
+          "codec": "MP3",
+          "bitrateKbps": 128,
+          "priority": 0,
+          "hls": true
+        }
+      ],
+      "probe": {
+        "ttfbMs": 317,
+        "firstFrameMs": 459,
+        "rmsDb": -17.9,
+        "peakDb": -5.1,
+        "silentRatio": 0.007,
+        "checks": 3,
+        "grade": "pass",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -2995,14 +2984,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 693,
-        "firstFrameMs": 1590,
-        "rmsDb": -17.2,
-        "peakDb": -3.3,
-        "silentRatio": 0.033,
+        "ttfbMs": 558,
+        "firstFrameMs": 2296,
+        "rmsDb": -15.2,
+        "peakDb": -3.9,
+        "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3029,14 +3018,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 945,
-        "firstFrameMs": 1897,
-        "rmsDb": -19.9,
-        "peakDb": -6.6,
-        "silentRatio": 0.0,
+        "ttfbMs": 570,
+        "firstFrameMs": 1636,
+        "rmsDb": -17.0,
+        "peakDb": -5.4,
+        "silentRatio": 0.007,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3063,48 +3052,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 574,
-        "firstFrameMs": 3157,
-        "rmsDb": -19.9,
-        "peakDb": -6.3,
-        "silentRatio": 0.04,
-        "checks": 3,
-        "grade": "degraded",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
-        "consecutiveFailures": 0
-      }
-    },
-    "1910": {
-      "id": "1910",
-      "name": "新疆交通广播 FM94.9 (Opt-2)",
-      "shortLabel": "新疆交通广播FM",
-      "program": null,
-      "favicon": null,
-      "freqMHz": 94.92,
-      "path": [
-        "p-新疆",
-        "p-新疆-c-交通",
-        "1910"
-      ],
-      "order": 66,
-      "streams": [
-        {
-          "url": "http://ls.qingting.fm/live/1910.m3u8",
-          "codec": "MP3",
-          "bitrateKbps": 128,
-          "priority": 0,
-          "hls": true
-        }
-      ],
-      "probe": {
-        "ttfbMs": 538,
-        "firstFrameMs": 1708,
-        "rmsDb": -21.0,
-        "peakDb": -0.3,
-        "silentRatio": 0.0,
+        "ttfbMs": 978,
+        "firstFrameMs": 1999,
+        "rmsDb": -18.3,
+        "peakDb": -4.9,
+        "silentRatio": 0.027,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3120,7 +3075,7 @@
         "p-其他-c-新闻",
         "1610"
       ],
-      "order": 67,
+      "order": 66,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1610.m3u8",
@@ -3131,14 +3086,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 536,
-        "firstFrameMs": 1459,
-        "rmsDb": -22.9,
-        "peakDb": -7.7,
+        "ttfbMs": 553,
+        "firstFrameMs": 1566,
+        "rmsDb": -26.1,
+        "peakDb": -9.2,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3154,7 +3109,7 @@
         "p-山东-c-新闻",
         "60180"
       ],
-      "order": 68,
+      "order": 67,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/60180.m3u8",
@@ -3165,14 +3120,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 604,
-        "firstFrameMs": 2456,
-        "rmsDb": -19.4,
+        "ttfbMs": 605,
+        "firstFrameMs": 1692,
+        "rmsDb": -21.7,
         "peakDb": -7.9,
-        "silentRatio": 0.0,
+        "silentRatio": 0.013,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3188,7 +3143,7 @@
         "p-广西-c-音乐",
         "4875"
       ],
-      "order": 69,
+      "order": 68,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4875.m3u8",
@@ -3199,14 +3154,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 570,
-        "firstFrameMs": 2061,
-        "rmsDb": -21.8,
-        "peakDb": -10.8,
+        "ttfbMs": 552,
+        "firstFrameMs": 1693,
+        "rmsDb": -23.5,
+        "peakDb": -11.2,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3222,7 +3177,7 @@
         "p-浙江-c-综合",
         "4519"
       ],
-      "order": 70,
+      "order": 69,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4519.m3u8",
@@ -3233,33 +3188,33 @@
         }
       ],
       "probe": {
-        "ttfbMs": 1646,
-        "firstFrameMs": 2201,
-        "rmsDb": -19.6,
-        "peakDb": -9.2,
-        "silentRatio": 0.007,
+        "ttfbMs": 578,
+        "firstFrameMs": 2233,
+        "rmsDb": -16.6,
+        "peakDb": -8.8,
+        "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
-    "index-11": {
-      "id": "index-11",
-      "name": "CNR 经济之声 (Opt-2)",
-      "shortLabel": "CNR经济之声(",
+    "1274": {
+      "id": "1274",
+      "name": "珠海电台先锋951",
+      "shortLabel": "珠海电台先锋95",
       "program": null,
       "favicon": null,
-      "freqMHz": 95.05,
+      "freqMHz": 95.1,
       "path": [
         "p-其他",
-        "p-其他-c-经济",
-        "index-11"
+        "p-其他-c-综合",
+        "1274"
       ],
-      "order": 71,
+      "order": 70,
       "streams": [
         {
-          "url": "http://ngcdn002.cnr.cn/live/jjzs/index.m3u8",
+          "url": "http://ls.qingting.fm/live/1274.m3u8",
           "codec": "MP3",
           "bitrateKbps": 128,
           "priority": 0,
@@ -3267,48 +3222,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 384,
-        "firstFrameMs": 733,
-        "rmsDb": -16.1,
-        "peakDb": -4.9,
-        "silentRatio": 0.0,
+        "ttfbMs": 555,
+        "firstFrameMs": 1663,
+        "rmsDb": -32.1,
+        "peakDb": -13.3,
+        "silentRatio": 0.053,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
-        "consecutiveFailures": 0
-      }
-    },
-    "4956": {
-      "id": "4956",
-      "name": "青岛故事广播 FM95.2",
-      "shortLabel": "青岛故事广播FM",
-      "program": null,
-      "favicon": null,
-      "freqMHz": 95.2,
-      "path": [
-        "p-其他",
-        "p-其他-c-故事",
-        "4956"
-      ],
-      "order": 72,
-      "streams": [
-        {
-          "url": "http://ls.qingting.fm/live/4956.m3u8",
-          "codec": "MP3",
-          "bitrateKbps": 128,
-          "priority": 0,
-          "hls": true
-        }
-      ],
-      "probe": {
-        "ttfbMs": 560,
-        "firstFrameMs": 1583,
-        "rmsDb": -19.6,
-        "peakDb": -1.9,
-        "silentRatio": 0.0,
-        "checks": 3,
-        "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3318,13 +3239,13 @@
       "shortLabel": "贵州电台交通广播",
       "program": null,
       "favicon": null,
-      "freqMHz": 95.21,
+      "freqMHz": 95.2,
       "path": [
         "p-贵州",
         "p-贵州-c-交通",
         "23927"
       ],
-      "order": 73,
+      "order": 71,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/23927.m3u8",
@@ -3335,14 +3256,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 527,
-        "firstFrameMs": 2179,
-        "rmsDb": -21.9,
-        "peakDb": -11.6,
+        "ttfbMs": 534,
+        "firstFrameMs": 1623,
+        "rmsDb": -22.7,
+        "peakDb": -11.4,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3358,7 +3279,7 @@
         "p-广东-c-综合",
         "4847"
       ],
-      "order": 74,
+      "order": 72,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4847.m3u8",
@@ -3369,48 +3290,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 566,
-        "firstFrameMs": 1466,
-        "rmsDb": -22.4,
-        "peakDb": -9.9,
-        "silentRatio": 0.067,
+        "ttfbMs": 565,
+        "firstFrameMs": 1657,
+        "rmsDb": -22.1,
+        "peakDb": -8.7,
+        "silentRatio": 0.007,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
-        "consecutiveFailures": 0
-      }
-    },
-    "1936": {
-      "id": "1936",
-      "name": "昆明汽车广播 FM95.4",
-      "shortLabel": "昆明汽车广播FM",
-      "program": null,
-      "favicon": null,
-      "freqMHz": 95.4,
-      "path": [
-        "p-其他",
-        "p-其他-c-汽车",
-        "1936"
-      ],
-      "order": 75,
-      "streams": [
-        {
-          "url": "http://ls.qingting.fm/live/1936.m3u8",
-          "codec": "MP3",
-          "bitrateKbps": 128,
-          "priority": 0,
-          "hls": true
-        }
-      ],
-      "probe": {
-        "ttfbMs": 1211,
-        "firstFrameMs": 3047,
-        "rmsDb": -15.0,
-        "peakDb": -4.1,
-        "silentRatio": 0.0,
-        "checks": 3,
-        "grade": "degraded",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3426,7 +3313,7 @@
         "p-其他-c-综合",
         "4937"
       ],
-      "order": 76,
+      "order": 73,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4937.m3u8",
@@ -3437,14 +3324,48 @@
         }
       ],
       "probe": {
-        "ttfbMs": 522,
-        "firstFrameMs": 1662,
-        "rmsDb": -30.8,
-        "peakDb": -13.9,
-        "silentRatio": 0.06,
+        "ttfbMs": 595,
+        "firstFrameMs": 2307,
+        "rmsDb": -32.2,
+        "peakDb": -16.1,
+        "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
+        "consecutiveFailures": 0
+      }
+    },
+    "1500": {
+      "id": "1500",
+      "name": "重庆交通广播 FM95.5",
+      "shortLabel": "重庆交通广播FM",
+      "program": null,
+      "favicon": null,
+      "freqMHz": 95.51,
+      "path": [
+        "p-重庆",
+        "p-重庆-c-交通",
+        "1500"
+      ],
+      "order": 74,
+      "streams": [
+        {
+          "url": "http://ls.qingting.fm/live/1500.m3u8",
+          "codec": "MP3",
+          "bitrateKbps": 128,
+          "priority": 0,
+          "hls": true
+        }
+      ],
+      "probe": {
+        "ttfbMs": 579,
+        "firstFrameMs": 1693,
+        "rmsDb": -17.0,
+        "peakDb": -5.8,
+        "silentRatio": 0.0,
+        "checks": 3,
+        "grade": "pass",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3454,13 +3375,13 @@
       "shortLabel": "重庆交通广播FM",
       "program": null,
       "favicon": null,
-      "freqMHz": 95.51,
+      "freqMHz": 95.52,
       "path": [
         "p-重庆",
         "p-重庆-c-交通",
         "64-6"
       ],
-      "order": 77,
+      "order": 75,
       "streams": [
         {
           "url": "http://live.xmcdn.com/live/130/64.m3u8",
@@ -3478,14 +3399,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 525,
-        "firstFrameMs": 2292,
-        "rmsDb": -17.7,
+        "ttfbMs": 466,
+        "firstFrameMs": 1899,
+        "rmsDb": -17.4,
         "peakDb": -5.3,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3501,7 +3422,7 @@
         "p-其他-c-音乐",
         "4969"
       ],
-      "order": 78,
+      "order": 76,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4969.m3u8",
@@ -3512,33 +3433,33 @@
         }
       ],
       "probe": {
-        "ttfbMs": 1244,
-        "firstFrameMs": 1554,
-        "rmsDb": -11.4,
-        "peakDb": 0.0,
+        "ttfbMs": 1321,
+        "firstFrameMs": 1658,
+        "rmsDb": -12.0,
+        "peakDb": -0.1,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
-    "1934": {
-      "id": "1934",
-      "name": "昆明阳光广播",
-      "shortLabel": "昆明阳光广播",
+    "2131011": {
+      "id": "2131011",
+      "name": "北京好音乐 FM95.9",
+      "shortLabel": "北京好音乐FM9",
       "program": null,
       "favicon": null,
-      "freqMHz": 96.07,
+      "freqMHz": 95.9,
       "path": [
-        "p-其他",
-        "p-其他-c-综合",
-        "1934"
+        "p-北京",
+        "p-北京-c-音乐",
+        "2131011"
       ],
-      "order": 79,
+      "order": 77,
       "streams": [
         {
-          "url": "http://ls.qingting.fm/live/1934.m3u8",
+          "url": "http://ls.qingting.fm/live/2131011.m3u8",
           "codec": "MP3",
           "bitrateKbps": 128,
           "priority": 0,
@@ -3546,14 +3467,48 @@
         }
       ],
       "probe": {
-        "ttfbMs": 598,
-        "firstFrameMs": 1653,
-        "rmsDb": -14.7,
-        "peakDb": -3.4,
+        "ttfbMs": 569,
+        "firstFrameMs": 1664,
+        "rmsDb": -15.4,
+        "peakDb": -4.8,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
+        "consecutiveFailures": 0
+      }
+    },
+    "1937": {
+      "id": "1937",
+      "name": "昆明资讯频率",
+      "shortLabel": "昆明资讯频率",
+      "program": null,
+      "favicon": null,
+      "freqMHz": 95.91,
+      "path": [
+        "p-其他",
+        "p-其他-c-综合",
+        "1937"
+      ],
+      "order": 78,
+      "streams": [
+        {
+          "url": "http://ls.qingting.fm/live/1937.m3u8",
+          "codec": "MP3",
+          "bitrateKbps": 128,
+          "priority": 0,
+          "hls": true
+        }
+      ],
+      "probe": {
+        "ttfbMs": 567,
+        "firstFrameMs": 2897,
+        "rmsDb": -15.7,
+        "peakDb": -3.6,
+        "silentRatio": 0.0,
+        "checks": 3,
+        "grade": "pass",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3569,7 +3524,7 @@
         "p-新疆-c-新闻",
         "1902"
       ],
-      "order": 80,
+      "order": 79,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1902.m3u8",
@@ -3580,14 +3535,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 575,
-        "firstFrameMs": 5579,
-        "rmsDb": -12.9,
-        "peakDb": -0.3,
-        "silentRatio": 0.0,
+        "ttfbMs": 582,
+        "firstFrameMs": 3402,
+        "rmsDb": -22.0,
+        "peakDb": -2.1,
+        "silentRatio": 0.06,
         "checks": 3,
         "grade": "degraded",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3603,7 +3558,7 @@
         "p-甘肃-c-新闻",
         "64-12"
       ],
-      "order": 81,
+      "order": 80,
       "streams": [
         {
           "url": "http://live.xmcdn.com/live/287/64.m3u8",
@@ -3614,48 +3569,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 508,
-        "firstFrameMs": 1629,
-        "rmsDb": -23.9,
-        "peakDb": -9.4,
-        "silentRatio": 0.007,
+        "ttfbMs": 504,
+        "firstFrameMs": 1846,
+        "rmsDb": -28.7,
+        "peakDb": -14.1,
+        "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
-        "consecutiveFailures": 0
-      }
-    },
-    "1937": {
-      "id": "1937",
-      "name": "昆明资讯频率",
-      "shortLabel": "昆明资讯频率",
-      "program": null,
-      "favicon": null,
-      "freqMHz": 96.18,
-      "path": [
-        "p-其他",
-        "p-其他-c-综合",
-        "1937"
-      ],
-      "order": 82,
-      "streams": [
-        {
-          "url": "http://ls.qingting.fm/live/1937.m3u8",
-          "codec": "MP3",
-          "bitrateKbps": 128,
-          "priority": 0,
-          "hls": true
-        }
-      ],
-      "probe": {
-        "ttfbMs": 612,
-        "firstFrameMs": 1654,
-        "rmsDb": -16.8,
-        "peakDb": -4.6,
-        "silentRatio": 0.013,
-        "checks": 3,
-        "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3671,7 +3592,7 @@
         "p-其他-c-新闻",
         "4848"
       ],
-      "order": 83,
+      "order": 81,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4848.m3u8",
@@ -3682,14 +3603,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 546,
-        "firstFrameMs": 2240,
-        "rmsDb": -24.4,
-        "peakDb": -12.6,
+        "ttfbMs": 543,
+        "firstFrameMs": 1531,
+        "rmsDb": -23.8,
+        "peakDb": -7.7,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3705,7 +3626,7 @@
         "p-其他-c-新闻",
         "64-22"
       ],
-      "order": 84,
+      "order": 82,
       "streams": [
         {
           "url": "http://live.xmcdn.com/live/256/64.m3u8",
@@ -3718,19 +3639,19 @@
           "url": "http://ls.qingting.fm/live/4848.m3u8",
           "codec": "MP3",
           "bitrateKbps": 128,
-          "priority": 1,
+          "priority": 2,
           "hls": true
         }
       ],
       "probe": {
-        "ttfbMs": 530,
-        "firstFrameMs": 3096,
-        "rmsDb": -25.1,
-        "peakDb": -12.3,
+        "ttfbMs": 535,
+        "firstFrameMs": 1827,
+        "rmsDb": -24.1,
+        "peakDb": -8.0,
         "silentRatio": 0.0,
         "checks": 3,
-        "grade": "degraded",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "grade": "pass",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3746,7 +3667,7 @@
         "p-其他-c-音乐",
         "2227017"
       ],
-      "order": 85,
+      "order": 83,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/2227017.m3u8",
@@ -3757,48 +3678,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 562,
-        "firstFrameMs": 1518,
-        "rmsDb": -11.1,
+        "ttfbMs": 574,
+        "firstFrameMs": 1678,
+        "rmsDb": -10.3,
         "peakDb": 0.0,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
-        "consecutiveFailures": 0
-      }
-    },
-    "1757": {
-      "id": "1757",
-      "name": "广西北部湾之声(广西对外广播) FM96.4",
-      "shortLabel": "广西北部湾之声(",
-      "program": null,
-      "favicon": null,
-      "freqMHz": 96.41,
-      "path": [
-        "p-广西",
-        "p-广西-c-综合",
-        "1757"
-      ],
-      "order": 86,
-      "streams": [
-        {
-          "url": "http://ls.qingting.fm/live/1757.m3u8",
-          "codec": "MP3",
-          "bitrateKbps": 128,
-          "priority": 0,
-          "hls": true
-        }
-      ],
-      "probe": {
-        "ttfbMs": 576,
-        "firstFrameMs": 1876,
-        "rmsDb": -23.0,
-        "peakDb": -10.7,
-        "silentRatio": 0.0,
-        "checks": 3,
-        "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3814,7 +3701,7 @@
         "p-浙江-c-音乐",
         "4866"
       ],
-      "order": 87,
+      "order": 84,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4866.m3u8",
@@ -3825,14 +3712,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 556,
-        "firstFrameMs": 2527,
-        "rmsDb": -18.9,
-        "peakDb": -8.2,
+        "ttfbMs": 576,
+        "firstFrameMs": 1609,
+        "rmsDb": -19.2,
+        "peakDb": -8.1,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3848,7 +3735,7 @@
         "p-重庆-c-新闻",
         "1498"
       ],
-      "order": 88,
+      "order": 85,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1498.m3u8",
@@ -3859,14 +3746,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 529,
-        "firstFrameMs": 1791,
-        "rmsDb": -17.0,
-        "peakDb": -4.4,
+        "ttfbMs": 531,
+        "firstFrameMs": 2092,
+        "rmsDb": -17.3,
+        "peakDb": -5.7,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3882,7 +3769,7 @@
         "p-云南-c-音乐",
         "1929"
       ],
-      "order": 89,
+      "order": 86,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1929.m3u8",
@@ -3893,14 +3780,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 538,
-        "firstFrameMs": 1695,
-        "rmsDb": -21.1,
-        "peakDb": -9.0,
+        "ttfbMs": 542,
+        "firstFrameMs": 1600,
+        "rmsDb": -22.1,
+        "peakDb": -8.7,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3916,7 +3803,7 @@
         "p-其他-c-新闻",
         "1611381"
       ],
-      "order": 90,
+      "order": 87,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1611381.m3u8",
@@ -3927,48 +3814,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 991,
-        "firstFrameMs": 2239,
-        "rmsDb": -25.7,
-        "peakDb": -10.9,
-        "silentRatio": 0.007,
+        "ttfbMs": 540,
+        "firstFrameMs": 1715,
+        "rmsDb": -25.2,
+        "peakDb": -11.0,
+        "silentRatio": 0.013,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
-        "consecutiveFailures": 0
-      }
-    },
-    "1754": {
-      "id": "1754",
-      "name": "广西女主播电台 FM97.0",
-      "shortLabel": "广西女主播电台F",
-      "program": null,
-      "favicon": null,
-      "freqMHz": 97.02,
-      "path": [
-        "p-广西",
-        "p-广西-c-综合",
-        "1754"
-      ],
-      "order": 91,
-      "streams": [
-        {
-          "url": "http://ls.qingting.fm/live/1754.m3u8",
-          "codec": "MP3",
-          "bitrateKbps": 128,
-          "priority": 0,
-          "hls": true
-        }
-      ],
-      "probe": {
-        "ttfbMs": 995,
-        "firstFrameMs": 1819,
-        "rmsDb": -26.5,
-        "peakDb": -11.7,
-        "silentRatio": 0.0,
-        "checks": 3,
-        "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -3984,7 +3837,7 @@
         "p-其他-c-音乐",
         "1271"
       ],
-      "order": 92,
+      "order": 88,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1271.m3u8",
@@ -3995,14 +3848,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 571,
-        "firstFrameMs": 2212,
-        "rmsDb": -13.6,
-        "peakDb": -3.7,
-        "silentRatio": 0.0,
+        "ttfbMs": 597,
+        "firstFrameMs": 1754,
+        "rmsDb": -15.3,
+        "peakDb": -3.6,
+        "silentRatio": 0.013,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4018,7 +3871,7 @@
         "p-青海-c-交通",
         "5009"
       ],
-      "order": 93,
+      "order": 89,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/5009.m3u8",
@@ -4029,14 +3882,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 582,
-        "firstFrameMs": 2371,
-        "rmsDb": -2.1,
+        "ttfbMs": 971,
+        "firstFrameMs": 1688,
+        "rmsDb": -5.9,
         "peakDb": 0.0,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4052,7 +3905,7 @@
         "p-北京-c-音乐",
         "332"
       ],
-      "order": 94,
+      "order": 90,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/332.m3u8",
@@ -4063,14 +3916,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 579,
-        "firstFrameMs": 2910,
-        "rmsDb": -20.8,
-        "peakDb": -5.1,
+        "ttfbMs": 532,
+        "firstFrameMs": 2672,
+        "rmsDb": -16.3,
+        "peakDb": -5.0,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4086,7 +3939,7 @@
         "p-北京-c-音乐",
         "64"
       ],
-      "order": 95,
+      "order": 91,
       "streams": [
         {
           "url": "http://live.xmcdn.com/live/95/64.m3u8",
@@ -4104,14 +3957,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 707,
-        "firstFrameMs": 1559,
-        "rmsDb": -16.6,
-        "peakDb": -1.6,
+        "ttfbMs": 503,
+        "firstFrameMs": 1787,
+        "rmsDb": -12.0,
+        "peakDb": -1.5,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4127,7 +3980,7 @@
         "p-广东-c-经济",
         "1259"
       ],
-      "order": 96,
+      "order": 92,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1259.m3u8",
@@ -4138,14 +3991,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 592,
-        "firstFrameMs": 1593,
-        "rmsDb": -22.1,
-        "peakDb": -9.1,
-        "silentRatio": 0.027,
+        "ttfbMs": 566,
+        "firstFrameMs": 2644,
+        "rmsDb": -20.5,
+        "peakDb": -8.6,
+        "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4161,7 +4014,7 @@
         "p-广东-c-经济",
         "64-18"
       ],
-      "order": 97,
+      "order": 93,
       "streams": [
         {
           "url": "http://live.xmcdn.com/live/252/64.m3u8",
@@ -4179,14 +4032,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 508,
-        "firstFrameMs": 1502,
-        "rmsDb": -21.9,
-        "peakDb": -8.9,
-        "silentRatio": 0.04,
+        "ttfbMs": 459,
+        "firstFrameMs": 1414,
+        "rmsDb": -20.7,
+        "peakDb": -8.7,
+        "silentRatio": 0.007,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4202,7 +4055,7 @@
         "p-山东-c-综合",
         "60258"
       ],
-      "order": 98,
+      "order": 94,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/60258.m3u8",
@@ -4213,14 +4066,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 546,
-        "firstFrameMs": 1762,
-        "rmsDb": -21.4,
-        "peakDb": -8.1,
-        "silentRatio": 0.173,
+        "ttfbMs": 553,
+        "firstFrameMs": 1625,
+        "rmsDb": -16.2,
+        "peakDb": -7.9,
+        "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4230,13 +4083,13 @@
       "shortLabel": "CRI世界华声",
       "program": null,
       "favicon": null,
-      "freqMHz": 97.89,
+      "freqMHz": 97.77,
       "path": [
         "p-其他",
         "p-其他-c-综合",
         "hxfh"
       ],
-      "order": 99,
+      "order": 95,
       "streams": [
         {
           "url": "http://sk.cri.cn/hxfh.m3u8",
@@ -4247,14 +4100,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 490,
-        "firstFrameMs": 629,
-        "rmsDb": -22.8,
-        "peakDb": -5.3,
-        "silentRatio": 0.007,
+        "ttfbMs": 549,
+        "firstFrameMs": 1036,
+        "rmsDb": -23.0,
+        "peakDb": -9.0,
+        "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4264,13 +4117,13 @@
       "shortLabel": "CRI中文环球",
       "program": null,
       "favicon": null,
-      "freqMHz": 98.0,
+      "freqMHz": 97.88,
       "path": [
         "p-其他",
         "p-其他-c-综合",
         "hyhq"
       ],
-      "order": 100,
+      "order": 96,
       "streams": [
         {
           "url": "http://sk.cri.cn/hyhq.m3u8",
@@ -4281,14 +4134,48 @@
         }
       ],
       "probe": {
-        "ttfbMs": 344,
-        "firstFrameMs": 794,
-        "rmsDb": -26.6,
-        "peakDb": -7.5,
-        "silentRatio": 0.027,
+        "ttfbMs": 652,
+        "firstFrameMs": 881,
+        "rmsDb": -23.6,
+        "peakDb": -0.2,
+        "silentRatio": 0.133,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
+        "consecutiveFailures": 0
+      }
+    },
+    "index-2": {
+      "id": "index-2",
+      "name": "CNR 中国之声-柳州小韦整理 (Opt-2)",
+      "shortLabel": "CNR中国之声-",
+      "program": null,
+      "favicon": null,
+      "freqMHz": 98.0,
+      "path": [
+        "p-其他",
+        "p-其他-c-综合",
+        "index-2"
+      ],
+      "order": 97,
+      "streams": [
+        {
+          "url": "http://ngcdn001.cnr.cn/live/zgzs/index.m3u8",
+          "codec": "MP3",
+          "bitrateKbps": 128,
+          "priority": 0,
+          "hls": true
+        }
+      ],
+      "probe": {
+        "ttfbMs": 226,
+        "firstFrameMs": 177,
+        "rmsDb": -17.9,
+        "peakDb": -5.1,
+        "silentRatio": 0.007,
+        "checks": 3,
+        "grade": "pass",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4304,7 +4191,7 @@
         "p-四川-c-新闻",
         "4906"
       ],
-      "order": 101,
+      "order": 98,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4906.m3u8",
@@ -4315,48 +4202,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 538,
-        "firstFrameMs": 1476,
-        "rmsDb": -16.9,
+        "ttfbMs": 551,
+        "firstFrameMs": 1685,
+        "rmsDb": -18.7,
         "peakDb": -5.4,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
-        "consecutiveFailures": 0
-      }
-    },
-    "index-2": {
-      "id": "index-2",
-      "name": "CNR 中国之声-柳州小韦整理 (Opt-2)",
-      "shortLabel": "CNR中国之声-",
-      "program": null,
-      "favicon": null,
-      "freqMHz": 98.11,
-      "path": [
-        "p-其他",
-        "p-其他-c-综合",
-        "index-2"
-      ],
-      "order": 102,
-      "streams": [
-        {
-          "url": "http://ngcdn001.cnr.cn/live/zgzs/index.m3u8",
-          "codec": "MP3",
-          "bitrateKbps": 128,
-          "priority": 0,
-          "hls": true
-        }
-      ],
-      "probe": {
-        "ttfbMs": 564,
-        "firstFrameMs": 484,
-        "rmsDb": -17.2,
-        "peakDb": -5.0,
-        "silentRatio": 0.0,
-        "checks": 3,
-        "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4366,13 +4219,13 @@
       "shortLabel": "CRI南海之声",
       "program": null,
       "favicon": null,
-      "freqMHz": 98.23,
+      "freqMHz": 98.12,
       "path": [
         "p-其他",
         "p-其他-c-综合",
         "nhzs"
       ],
-      "order": 103,
+      "order": 99,
       "streams": [
         {
           "url": "http://sk.cri.cn/nhzs.m3u8",
@@ -4383,14 +4236,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 512,
-        "firstFrameMs": 872,
-        "rmsDb": -15.9,
-        "peakDb": -4.3,
-        "silentRatio": 0.007,
+        "ttfbMs": 327,
+        "firstFrameMs": 871,
+        "rmsDb": -28.0,
+        "peakDb": -10.0,
+        "silentRatio": 0.153,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4406,7 +4259,7 @@
         "p-其他-c-交通",
         "1840"
       ],
-      "order": 104,
+      "order": 100,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1840.m3u8",
@@ -4417,48 +4270,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 558,
-        "firstFrameMs": 2593,
-        "rmsDb": -20.9,
-        "peakDb": -0.0,
-        "silentRatio": 0.0,
+        "ttfbMs": 550,
+        "firstFrameMs": 2344,
+        "rmsDb": -25.1,
+        "peakDb": -3.5,
+        "silentRatio": 0.02,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
-        "consecutiveFailures": 0
-      }
-    },
-    "2811": {
-      "id": "2811",
-      "name": "湖州交通文艺广播 FM98.5",
-      "shortLabel": "湖州交通文艺广播",
-      "program": null,
-      "favicon": null,
-      "freqMHz": 98.5,
-      "path": [
-        "p-其他",
-        "p-其他-c-交通",
-        "2811"
-      ],
-      "order": 105,
-      "streams": [
-        {
-          "url": "http://ls.qingting.fm/live/2811.m3u8",
-          "codec": "MP3",
-          "bitrateKbps": 128,
-          "priority": 0,
-          "hls": true
-        }
-      ],
-      "probe": {
-        "ttfbMs": 608,
-        "firstFrameMs": 1548,
-        "rmsDb": -17.6,
-        "peakDb": -5.7,
-        "silentRatio": 0.0,
-        "checks": 3,
-        "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4474,7 +4293,7 @@
         "p-其他-c-新闻",
         "1220"
       ],
-      "order": 106,
+      "order": 101,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1220.m3u8",
@@ -4485,14 +4304,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 608,
-        "firstFrameMs": 1634,
-        "rmsDb": -22.3,
-        "peakDb": -6.9,
-        "silentRatio": 0.0,
+        "ttfbMs": 563,
+        "firstFrameMs": 1676,
+        "rmsDb": -31.5,
+        "peakDb": -8.3,
+        "silentRatio": 0.02,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4508,7 +4327,7 @@
         "p-其他-c-音乐",
         "1101"
       ],
-      "order": 107,
+      "order": 102,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1101.m3u8",
@@ -4519,14 +4338,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 571,
-        "firstFrameMs": 1889,
-        "rmsDb": -20.6,
-        "peakDb": -9.5,
+        "ttfbMs": 584,
+        "firstFrameMs": 1898,
+        "rmsDb": -23.1,
+        "peakDb": -7.9,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4542,7 +4361,7 @@
         "p-其他-c-综合",
         "3702178"
       ],
-      "order": 108,
+      "order": 103,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/3702178.m3u8",
@@ -4553,14 +4372,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 564,
-        "firstFrameMs": 2621,
-        "rmsDb": -18.0,
-        "peakDb": -1.3,
+        "ttfbMs": 562,
+        "firstFrameMs": 2988,
+        "rmsDb": -18.7,
+        "peakDb": -1.8,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4576,7 +4395,7 @@
         "p-陕西-c-音乐",
         "4873"
       ],
-      "order": 109,
+      "order": 104,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4873.m3u8",
@@ -4587,14 +4406,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 586,
-        "firstFrameMs": 1755,
-        "rmsDb": -16.1,
-        "peakDb": -5.2,
-        "silentRatio": 0.0,
+        "ttfbMs": 542,
+        "firstFrameMs": 2588,
+        "rmsDb": -14.9,
+        "peakDb": -2.0,
+        "silentRatio": 0.06,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4610,7 +4429,7 @@
         "p-其他-c-新闻",
         "5079970"
       ],
-      "order": 110,
+      "order": 105,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/5079970.m3u8",
@@ -4621,14 +4440,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 556,
-        "firstFrameMs": 2318,
-        "rmsDb": -18.1,
-        "peakDb": -1.5,
-        "silentRatio": 0.007,
+        "ttfbMs": 545,
+        "firstFrameMs": 1657,
+        "rmsDb": -14.6,
+        "peakDb": -1.1,
+        "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4644,7 +4463,7 @@
         "p-贵州-c-经济",
         "23935"
       ],
-      "order": 111,
+      "order": 106,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/23935.m3u8",
@@ -4655,14 +4474,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 600,
-        "firstFrameMs": 1518,
-        "rmsDb": -26.1,
-        "peakDb": -8.4,
-        "silentRatio": 0.007,
+        "ttfbMs": 570,
+        "firstFrameMs": 1729,
+        "rmsDb": -22.6,
+        "peakDb": -11.3,
+        "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4672,13 +4491,13 @@
       "shortLabel": "海口音乐广播",
       "program": null,
       "favicon": null,
-      "freqMHz": 99.02,
+      "freqMHz": 98.93,
       "path": [
         "p-其他",
         "p-其他-c-音乐",
         "23859"
       ],
-      "order": 112,
+      "order": 107,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/23859.m3u8",
@@ -4689,14 +4508,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 584,
-        "firstFrameMs": 1619,
-        "rmsDb": -18.0,
-        "peakDb": -2.0,
+        "ttfbMs": 971,
+        "firstFrameMs": 1636,
+        "rmsDb": -22.1,
+        "peakDb": -5.7,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4712,7 +4531,7 @@
         "p-山东-c-音乐",
         "1665"
       ],
-      "order": 113,
+      "order": 108,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1665.m3u8",
@@ -4723,14 +4542,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 552,
-        "firstFrameMs": 1612,
-        "rmsDb": -18.7,
-        "peakDb": -7.9,
+        "ttfbMs": 608,
+        "firstFrameMs": 1553,
+        "rmsDb": -18.2,
+        "peakDb": -8.4,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4746,7 +4565,7 @@
         "p-其他-c-综合",
         "76765"
       ],
-      "order": 114,
+      "order": 109,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/76765.m3u8",
@@ -4757,48 +4576,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 567,
-        "firstFrameMs": 2079,
-        "rmsDb": -9.0,
+        "ttfbMs": 554,
+        "firstFrameMs": 1841,
+        "rmsDb": -9.1,
         "peakDb": 0.0,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
-        "consecutiveFailures": 0
-      }
-    },
-    "1646": {
-      "id": "1646",
-      "name": "河北交通广播 FM99.2",
-      "shortLabel": "河北交通广播FM",
-      "program": null,
-      "favicon": null,
-      "freqMHz": 99.21,
-      "path": [
-        "p-河北",
-        "p-河北-c-交通",
-        "1646"
-      ],
-      "order": 115,
-      "streams": [
-        {
-          "url": "http://ls.qingting.fm/live/1646.m3u8",
-          "codec": "MP3",
-          "bitrateKbps": 128,
-          "priority": 0,
-          "hls": true
-        }
-      ],
-      "probe": {
-        "ttfbMs": 531,
-        "firstFrameMs": 2247,
-        "rmsDb": -20.4,
-        "peakDb": -9.4,
-        "silentRatio": 0.007,
-        "checks": 3,
-        "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4814,7 +4599,7 @@
         "p-广东-c-音乐",
         "1260"
       ],
-      "order": 116,
+      "order": 110,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1260.m3u8",
@@ -4825,14 +4610,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 577,
-        "firstFrameMs": 2648,
-        "rmsDb": -21.2,
+        "ttfbMs": 594,
+        "firstFrameMs": 1630,
+        "rmsDb": -21.6,
         "peakDb": -9.5,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4848,7 +4633,7 @@
         "p-广东-c-音乐",
         "64-19"
       ],
-      "order": 117,
+      "order": 111,
       "streams": [
         {
           "url": "http://live.xmcdn.com/live/74/64.m3u8",
@@ -4866,14 +4651,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 535,
-        "firstFrameMs": 2406,
-        "rmsDb": -21.4,
-        "peakDb": -9.6,
+        "ttfbMs": 997,
+        "firstFrameMs": 2323,
+        "rmsDb": -21.6,
+        "peakDb": -9.5,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4883,13 +4668,13 @@
       "shortLabel": "襄阳音乐广播",
       "program": null,
       "favicon": null,
-      "freqMHz": 99.36,
+      "freqMHz": 99.4,
       "path": [
         "p-其他",
         "p-其他-c-音乐",
         "5057"
       ],
-      "order": 118,
+      "order": 112,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/5057.m3u8",
@@ -4900,14 +4685,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 609,
-        "firstFrameMs": 1666,
-        "rmsDb": -20.8,
-        "peakDb": -7.0,
+        "ttfbMs": 568,
+        "firstFrameMs": 1596,
+        "rmsDb": -18.0,
+        "peakDb": -4.1,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4917,45 +4702,52 @@
       "shortLabel": "怀旧金曲965",
       "program": null,
       "favicon": null,
-      "freqMHz": 99.7,
+      "freqMHz": 99.74,
       "path": [
         "p-其他",
         "p-其他-c-音乐",
         "64k"
       ],
-      "order": 119,
+      "order": 113,
       "streams": [
         {
-          "url": "http://ls-hw.qtfm.cn/live/5022038/64k.m3u8",
+          "url": "http://ls.qingting.fm/live/5022038/64k.m3u8?format=aac",
           "codec": "MP3",
           "bitrateKbps": 128,
           "priority": 0,
           "hls": true
         },
         {
-          "url": "http://lhttp.qingting.fm/live/5022038/64k.mp3",
+          "url": "http://ls-hw.qtfm.cn/live/5022038/64k.m3u8?format=aac",
           "codec": "MP3",
           "bitrateKbps": 128,
           "priority": 2,
+          "hls": true
+        },
+        {
+          "url": "http://lhttp.qingting.fm/live/5022038/64k.mp3",
+          "codec": "MP3",
+          "bitrateKbps": 128,
+          "priority": 3,
           "hls": false
         },
         {
           "url": "http://lhttp.qtfm.cn/live/5022038/64k.mp3",
           "codec": "MP3",
           "bitrateKbps": 128,
-          "priority": 3,
+          "priority": 4,
           "hls": false
         }
       ],
       "probe": {
-        "ttfbMs": 911,
-        "firstFrameMs": 2135,
-        "rmsDb": -15.2,
-        "peakDb": -0.9,
+        "ttfbMs": 642,
+        "firstFrameMs": 2807,
+        "rmsDb": -17.6,
+        "peakDb": -2.4,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -4971,7 +4763,7 @@
         "p-其他-c-交通",
         "4973"
       ],
-      "order": 120,
+      "order": 114,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4973.m3u8",
@@ -4982,14 +4774,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 1592,
-        "firstFrameMs": 1805,
-        "rmsDb": -23.4,
-        "peakDb": -6.1,
+        "ttfbMs": 590,
+        "firstFrameMs": 1688,
+        "rmsDb": -22.4,
+        "peakDb": -6.4,
         "silentRatio": 0.013,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5005,7 +4797,7 @@
         "p-其他-c-新闻",
         "5016"
       ],
-      "order": 121,
+      "order": 115,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/5016.m3u8",
@@ -5016,14 +4808,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 550,
-        "firstFrameMs": 1425,
-        "rmsDb": -29.1,
-        "peakDb": -11.3,
-        "silentRatio": 0.167,
+        "ttfbMs": 524,
+        "firstFrameMs": 1670,
+        "rmsDb": -26.2,
+        "peakDb": -10.7,
+        "silentRatio": 0.053,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5039,7 +4831,7 @@
         "p-海南-c-交通",
         "4911"
       ],
-      "order": 122,
+      "order": 116,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4911.m3u8",
@@ -5050,14 +4842,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 575,
-        "firstFrameMs": 3026,
-        "rmsDb": -21.9,
-        "peakDb": -14.0,
-        "silentRatio": 0.0,
+        "ttfbMs": 554,
+        "firstFrameMs": 2944,
+        "rmsDb": -29.5,
+        "peakDb": -14.7,
+        "silentRatio": 0.02,
         "checks": 3,
-        "grade": "degraded",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "grade": "pass",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5067,13 +4859,13 @@
       "shortLabel": "北京文艺广播FM",
       "program": null,
       "favicon": null,
-      "freqMHz": 100.05,
+      "freqMHz": 100.09,
       "path": [
         "p-北京",
         "p-北京-c-文艺",
         "333"
       ],
-      "order": 123,
+      "order": 117,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/333.m3u8",
@@ -5084,14 +4876,48 @@
         }
       ],
       "probe": {
-        "ttfbMs": 622,
-        "firstFrameMs": 1555,
-        "rmsDb": -18.6,
-        "peakDb": -2.6,
+        "ttfbMs": 613,
+        "firstFrameMs": 1621,
+        "rmsDb": -19.1,
+        "peakDb": -2.9,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
+        "consecutiveFailures": 0
+      }
+    },
+    "60358": {
+      "id": "60358",
+      "name": "潍坊新闻广播 FM100.2",
+      "shortLabel": "潍坊新闻广播FM",
+      "program": null,
+      "favicon": null,
+      "freqMHz": 100.2,
+      "path": [
+        "p-其他",
+        "p-其他-c-新闻",
+        "60358"
+      ],
+      "order": 118,
+      "streams": [
+        {
+          "url": "http://ls.qingting.fm/live/60358.m3u8",
+          "codec": "MP3",
+          "bitrateKbps": 128,
+          "priority": 0,
+          "hls": true
+        }
+      ],
+      "probe": {
+        "ttfbMs": 549,
+        "firstFrameMs": 1666,
+        "rmsDb": -26.9,
+        "peakDb": -4.5,
+        "silentRatio": 0.0,
+        "checks": 3,
+        "grade": "pass",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5101,13 +4927,13 @@
       "shortLabel": "北京文艺广播FM",
       "program": null,
       "favicon": null,
-      "freqMHz": 100.16,
+      "freqMHz": 100.21,
       "path": [
         "p-北京",
         "p-北京-c-文艺",
         "64-3"
       ],
-      "order": 124,
+      "order": 119,
       "streams": [
         {
           "url": "http://live.xmcdn.com/live/94/64.m3u8",
@@ -5125,33 +4951,33 @@
         }
       ],
       "probe": {
-        "ttfbMs": 488,
-        "firstFrameMs": 1875,
-        "rmsDb": -14.4,
-        "peakDb": -0.8,
+        "ttfbMs": 559,
+        "firstFrameMs": 2223,
+        "rmsDb": -14.3,
+        "peakDb": -0.3,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
-    "60358": {
-      "id": "60358",
-      "name": "潍坊新闻广播 FM100.2",
-      "shortLabel": "潍坊新闻广播FM",
+    "23865": {
+      "id": "23865",
+      "name": "温州私家车音乐广播 FM100.3",
+      "shortLabel": "温州私家车音乐广",
       "program": null,
       "favicon": null,
-      "freqMHz": 100.2,
+      "freqMHz": 100.3,
       "path": [
         "p-其他",
-        "p-其他-c-新闻",
-        "60358"
+        "p-其他-c-音乐",
+        "23865"
       ],
-      "order": 125,
+      "order": 120,
       "streams": [
         {
-          "url": "http://ls.qingting.fm/live/60358.m3u8",
+          "url": "http://ls.qingting.fm/live/23865.m3u8",
           "codec": "MP3",
           "bitrateKbps": 128,
           "priority": 0,
@@ -5159,14 +4985,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 581,
-        "firstFrameMs": 1643,
-        "rmsDb": -17.3,
-        "peakDb": 0.0,
+        "ttfbMs": 617,
+        "firstFrameMs": 2564,
+        "rmsDb": -17.6,
+        "peakDb": -4.4,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5176,13 +5002,13 @@
       "shortLabel": "广西交通台FM1",
       "program": null,
       "favicon": null,
-      "freqMHz": 100.3,
+      "freqMHz": 100.31,
       "path": [
         "p-广西",
         "p-广西-c-交通",
         "1758"
       ],
-      "order": 126,
+      "order": 121,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1758.m3u8",
@@ -5193,14 +5019,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 1257,
-        "firstFrameMs": 2087,
-        "rmsDb": -21.8,
-        "peakDb": -11.2,
+        "ttfbMs": 1286,
+        "firstFrameMs": 2979,
+        "rmsDb": -23.9,
+        "peakDb": -11.3,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5216,7 +5042,7 @@
         "p-其他-c-综合",
         "1263"
       ],
-      "order": 127,
+      "order": 122,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1263.m3u8",
@@ -5227,14 +5053,48 @@
         }
       ],
       "probe": {
-        "ttfbMs": 587,
-        "firstFrameMs": 1615,
-        "rmsDb": -23.8,
-        "peakDb": -12.1,
+        "ttfbMs": 1554,
+        "firstFrameMs": 1929,
+        "rmsDb": -25.1,
+        "peakDb": -10.9,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
+        "consecutiveFailures": 0
+      }
+    },
+    "339": {
+      "id": "339",
+      "name": "北京新闻广播 FM100.6",
+      "shortLabel": "北京新闻广播FM",
+      "program": null,
+      "favicon": null,
+      "freqMHz": 100.6,
+      "path": [
+        "p-北京",
+        "p-北京-c-新闻",
+        "339"
+      ],
+      "order": 123,
+      "streams": [
+        {
+          "url": "http://ls.qingting.fm/live/339.m3u8",
+          "codec": "MP3",
+          "bitrateKbps": 128,
+          "priority": 0,
+          "hls": true
+        }
+      ],
+      "probe": {
+        "ttfbMs": 581,
+        "firstFrameMs": 1651,
+        "rmsDb": -13.3,
+        "peakDb": -1.6,
+        "silentRatio": 0.0,
+        "checks": 3,
+        "grade": "pass",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5250,7 +5110,7 @@
         "p-福建-c-交通",
         "64-11"
       ],
-      "order": 128,
+      "order": 124,
       "streams": [
         {
           "url": "http://live.xmcdn.com/live/790/64.m3u8",
@@ -5261,14 +5121,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 477,
-        "firstFrameMs": 1894,
-        "rmsDb": -14.5,
+        "ttfbMs": 511,
+        "firstFrameMs": 2306,
+        "rmsDb": -15.2,
         "peakDb": -3.2,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5284,7 +5144,7 @@
         "p-海南-c-综合",
         "1511803"
       ],
-      "order": 129,
+      "order": 125,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1511803.m3u8",
@@ -5295,14 +5155,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 537,
-        "firstFrameMs": 1523,
-        "rmsDb": -31.4,
-        "peakDb": -15.5,
-        "silentRatio": 0.2,
+        "ttfbMs": 590,
+        "firstFrameMs": 2552,
+        "rmsDb": -28.3,
+        "peakDb": -14.3,
+        "silentRatio": 0.047,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5318,7 +5178,7 @@
         "p-江苏-c-交通",
         "4054"
       ],
-      "order": 130,
+      "order": 126,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4054.m3u8",
@@ -5329,14 +5189,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 552,
-        "firstFrameMs": 2335,
-        "rmsDb": -18.0,
-        "peakDb": -3.4,
+        "ttfbMs": 611,
+        "firstFrameMs": 2642,
+        "rmsDb": -18.7,
+        "peakDb": -4.2,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5352,7 +5212,7 @@
         "p-上海-c-音乐",
         "274"
       ],
-      "order": 131,
+      "order": 127,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/274.m3u8",
@@ -5377,14 +5237,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 631,
-        "firstFrameMs": 2120,
-        "rmsDb": -17.2,
-        "peakDb": -5.7,
+        "ttfbMs": 530,
+        "firstFrameMs": 1355,
+        "rmsDb": -25.0,
+        "peakDb": -2.9,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5400,7 +5260,7 @@
         "p-其他-c-综合",
         "4237"
       ],
-      "order": 132,
+      "order": 128,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4237.m3u8",
@@ -5411,14 +5271,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 525,
-        "firstFrameMs": 1536,
-        "rmsDb": -25.5,
-        "peakDb": -4.3,
-        "silentRatio": 0.04,
+        "ttfbMs": 1612,
+        "firstFrameMs": 2565,
+        "rmsDb": -17.9,
+        "peakDb": -0.7,
+        "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5434,7 +5294,7 @@
         "p-其他-c-交通",
         "5079921"
       ],
-      "order": 133,
+      "order": 129,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/5079921.m3u8",
@@ -5445,14 +5305,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 530,
-        "firstFrameMs": 2573,
-        "rmsDb": -17.1,
-        "peakDb": -3.0,
+        "ttfbMs": 561,
+        "firstFrameMs": 1698,
+        "rmsDb": -14.3,
+        "peakDb": -2.5,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5468,7 +5328,7 @@
         "p-河北-c-音乐",
         "1649"
       ],
-      "order": 134,
+      "order": 130,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1649.m3u8",
@@ -5479,14 +5339,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 557,
-        "firstFrameMs": 1541,
-        "rmsDb": -21.7,
-        "peakDb": -9.6,
+        "ttfbMs": 602,
+        "firstFrameMs": 1921,
+        "rmsDb": -20.7,
+        "peakDb": -9.1,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5502,7 +5362,7 @@
         "p-其他-c-音乐",
         "1185"
       ],
-      "order": 135,
+      "order": 131,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1185.m3u8",
@@ -5513,14 +5373,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 574,
-        "firstFrameMs": 1559,
-        "rmsDb": -20.5,
-        "peakDb": -4.4,
+        "ttfbMs": 586,
+        "firstFrameMs": 2402,
+        "rmsDb": -18.2,
+        "peakDb": -5.1,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5536,7 +5396,7 @@
         "p-其他-c-音乐",
         "52710"
       ],
-      "order": 136,
+      "order": 132,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/52710.m3u8",
@@ -5547,14 +5407,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 582,
-        "firstFrameMs": 1545,
+        "ttfbMs": 587,
+        "firstFrameMs": 1628,
         "rmsDb": -24.7,
-        "peakDb": -9.7,
+        "peakDb": -10.4,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5570,7 +5430,7 @@
         "p-其他-c-音乐",
         "64-23"
       ],
-      "order": 137,
+      "order": 133,
       "streams": [
         {
           "url": "http://live.xmcdn.com/live/257/64.m3u8",
@@ -5588,14 +5448,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 771,
-        "firstFrameMs": 1590,
-        "rmsDb": -24.3,
-        "peakDb": -9.6,
+        "ttfbMs": 422,
+        "firstFrameMs": 1994,
+        "rmsDb": -21.3,
+        "peakDb": -10.1,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5611,7 +5471,7 @@
         "p-其他-c-交通",
         "86747"
       ],
-      "order": 138,
+      "order": 134,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/86747.m3u8",
@@ -5622,14 +5482,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 609,
-        "firstFrameMs": 1594,
-        "rmsDb": -16.7,
-        "peakDb": -3.8,
+        "ttfbMs": 584,
+        "firstFrameMs": 1586,
+        "rmsDb": -16.1,
+        "peakDb": -3.7,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5645,7 +5505,7 @@
         "p-其他-c-综合",
         "2915753"
       ],
-      "order": 139,
+      "order": 135,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/2915753.m3u8",
@@ -5656,33 +5516,33 @@
         }
       ],
       "probe": {
-        "ttfbMs": 562,
-        "firstFrameMs": 2041,
-        "rmsDb": -17.4,
-        "peakDb": -3.5,
+        "ttfbMs": 560,
+        "firstFrameMs": 1764,
+        "rmsDb": -18.1,
+        "peakDb": -4.9,
         "silentRatio": 0.073,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
-    "78923": {
-      "id": "78923",
-      "name": "新疆维吾尔语交通文艺广播 (Opt-2)",
-      "shortLabel": "新疆维吾尔语交通",
+    "2812": {
+      "id": "2812",
+      "name": "湖州经济广播 FM103.5",
+      "shortLabel": "湖州经济广播FM",
       "program": null,
       "favicon": null,
-      "freqMHz": 103.45,
+      "freqMHz": 103.5,
       "path": [
-        "p-新疆",
-        "p-新疆-c-交通",
-        "78923"
+        "p-其他",
+        "p-其他-c-经济",
+        "2812"
       ],
-      "order": 140,
+      "order": 136,
       "streams": [
         {
-          "url": "http://ls.qingting.fm/live/78923.m3u8",
+          "url": "http://ls.qingting.fm/live/2812.m3u8",
           "codec": "MP3",
           "bitrateKbps": 128,
           "priority": 0,
@@ -5690,14 +5550,48 @@
         }
       ],
       "probe": {
-        "ttfbMs": 559,
-        "firstFrameMs": 2311,
-        "rmsDb": -13.2,
-        "peakDb": 0.0,
-        "silentRatio": 0.007,
+        "ttfbMs": 1539,
+        "firstFrameMs": 3392,
+        "rmsDb": -15.5,
+        "peakDb": -4.3,
+        "silentRatio": 0.0,
+        "checks": 3,
+        "grade": "degraded",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
+        "consecutiveFailures": 0
+      }
+    },
+    "1903": {
+      "id": "1903",
+      "name": "新疆蒙古语广播 (Opt-1)",
+      "shortLabel": "新疆蒙古语广播(",
+      "program": null,
+      "favicon": null,
+      "freqMHz": 103.58,
+      "path": [
+        "p-新疆",
+        "p-新疆-c-综合",
+        "1903"
+      ],
+      "order": 137,
+      "streams": [
+        {
+          "url": "http://ls.qingting.fm/live/1903.m3u8",
+          "codec": "MP3",
+          "bitrateKbps": 128,
+          "priority": 0,
+          "hls": true
+        }
+      ],
+      "probe": {
+        "ttfbMs": 589,
+        "firstFrameMs": 1890,
+        "rmsDb": -22.5,
+        "peakDb": -0.1,
+        "silentRatio": 0.153,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5713,7 +5607,7 @@
         "p-广东-c-综合",
         "469"
       ],
-      "order": 141,
+      "order": 138,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/469.m3u8",
@@ -5724,48 +5618,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 1268,
-        "firstFrameMs": 2323,
-        "rmsDb": -24.6,
-        "peakDb": -10.0,
-        "silentRatio": 0.167,
-        "checks": 3,
-        "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
-        "consecutiveFailures": 0
-      }
-    },
-    "1903": {
-      "id": "1903",
-      "name": "新疆蒙古语广播 (Opt-1)",
-      "shortLabel": "新疆蒙古语广播(",
-      "program": null,
-      "favicon": null,
-      "freqMHz": 103.68,
-      "path": [
-        "p-新疆",
-        "p-新疆-c-综合",
-        "1903"
-      ],
-      "order": 142,
-      "streams": [
-        {
-          "url": "http://ls.qingting.fm/live/1903.m3u8",
-          "codec": "MP3",
-          "bitrateKbps": 128,
-          "priority": 0,
-          "hls": true
-        }
-      ],
-      "probe": {
-        "ttfbMs": 575,
-        "firstFrameMs": 1717,
-        "rmsDb": -16.5,
-        "peakDb": -2.9,
+        "ttfbMs": 618,
+        "firstFrameMs": 1546,
+        "rmsDb": -22.8,
+        "peakDb": -9.3,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5781,7 +5641,7 @@
         "p-海南-c-旅游",
         "1862"
       ],
-      "order": 143,
+      "order": 139,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1862.m3u8",
@@ -5792,14 +5652,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 1591,
-        "firstFrameMs": 1586,
-        "rmsDb": -24.3,
-        "peakDb": -14.6,
+        "ttfbMs": 543,
+        "firstFrameMs": 1734,
+        "rmsDb": -24.1,
+        "peakDb": -14.4,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5815,7 +5675,7 @@
         "p-其他-c-交通",
         "23863"
       ],
-      "order": 144,
+      "order": 140,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/23863.m3u8",
@@ -5826,14 +5686,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 516,
-        "firstFrameMs": 1678,
-        "rmsDb": -16.7,
+        "ttfbMs": 1575,
+        "firstFrameMs": 2389,
+        "rmsDb": -17.5,
         "peakDb": -4.2,
-        "silentRatio": 0.0,
+        "silentRatio": 0.013,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5849,7 +5709,7 @@
         "p-北京-c-交通",
         "336"
       ],
-      "order": 145,
+      "order": 141,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/336.m3u8",
@@ -5860,14 +5720,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 610,
-        "firstFrameMs": 1389,
-        "rmsDb": -17.7,
-        "peakDb": -5.1,
-        "silentRatio": 0.013,
+        "ttfbMs": 574,
+        "firstFrameMs": 2057,
+        "rmsDb": -15.7,
+        "peakDb": -4.5,
+        "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5883,7 +5743,7 @@
         "p-北京-c-交通",
         "64-2"
       ],
-      "order": 146,
+      "order": 142,
       "streams": [
         {
           "url": "http://live.xmcdn.com/live/93/64.m3u8",
@@ -5901,14 +5761,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 560,
-        "firstFrameMs": 1901,
-        "rmsDb": -13.5,
-        "peakDb": -1.0,
+        "ttfbMs": 516,
+        "firstFrameMs": 1764,
+        "rmsDb": -12.8,
+        "peakDb": -1.2,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5918,13 +5778,13 @@
       "shortLabel": "江苏金陵之声",
       "program": null,
       "favicon": null,
-      "freqMHz": 104.14,
+      "freqMHz": 103.93,
       "path": [
         "p-江苏",
         "p-江苏-c-综合",
         "live"
       ],
-      "order": 147,
+      "order": 143,
       "streams": [
         {
           "url": "http://lzlive.vojs.cn/Hd2hIgM/92/live.m3u8",
@@ -5935,14 +5795,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 707,
-        "firstFrameMs": 2050,
-        "rmsDb": -17.9,
-        "peakDb": -3.7,
+        "ttfbMs": 594,
+        "firstFrameMs": 1907,
+        "rmsDb": -16.7,
+        "peakDb": -4.2,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5958,7 +5818,7 @@
         "p-其他-c-交通",
         "1611"
       ],
-      "order": 148,
+      "order": 144,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1611.m3u8",
@@ -5969,14 +5829,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 570,
-        "firstFrameMs": 2982,
-        "rmsDb": -29.6,
-        "peakDb": -12.6,
-        "silentRatio": 0.027,
+        "ttfbMs": 617,
+        "firstFrameMs": 1607,
+        "rmsDb": -23.8,
+        "peakDb": -8.5,
+        "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -5992,7 +5852,7 @@
         "p-其他-c-故事",
         "1672"
       ],
-      "order": 149,
+      "order": 145,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1672.m3u8",
@@ -6003,14 +5863,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 555,
-        "firstFrameMs": 1559,
-        "rmsDb": -14.5,
-        "peakDb": 0.0,
-        "silentRatio": 0.14,
+        "ttfbMs": 1560,
+        "firstFrameMs": 2581,
+        "rmsDb": -27.3,
+        "peakDb": -12.1,
+        "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6026,7 +5886,7 @@
         "p-河北-c-新闻",
         "1644"
       ],
-      "order": 150,
+      "order": 146,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1644.m3u8",
@@ -6037,14 +5897,48 @@
         }
       ],
       "probe": {
-        "ttfbMs": 587,
-        "firstFrameMs": 1732,
-        "rmsDb": -22.0,
-        "peakDb": -11.3,
-        "silentRatio": 0.0,
+        "ttfbMs": 550,
+        "firstFrameMs": 1679,
+        "rmsDb": -24.3,
+        "peakDb": -11.2,
+        "silentRatio": 0.013,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
+        "consecutiveFailures": 0
+      }
+    },
+    "4018": {
+      "id": "4018",
+      "name": "太原私家车Radio FM104.4",
+      "shortLabel": "太原私家车Rad",
+      "program": null,
+      "favicon": null,
+      "freqMHz": 104.4,
+      "path": [
+        "p-其他",
+        "p-其他-c-综合",
+        "4018"
+      ],
+      "order": 147,
+      "streams": [
+        {
+          "url": "http://ls.qingting.fm/live/4018.m3u8",
+          "codec": "MP3",
+          "bitrateKbps": 128,
+          "priority": 0,
+          "hls": true
+        }
+      ],
+      "probe": {
+        "ttfbMs": 569,
+        "firstFrameMs": 5916,
+        "rmsDb": -12.9,
+        "peakDb": 0.0,
+        "silentRatio": 0.0,
+        "checks": 3,
+        "grade": "degraded",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6060,7 +5954,7 @@
         "p-其他-c-新闻",
         "23891"
       ],
-      "order": 151,
+      "order": 148,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/23891.m3u8",
@@ -6071,14 +5965,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 939,
-        "firstFrameMs": 2040,
-        "rmsDb": -25.8,
-        "peakDb": -11.9,
-        "silentRatio": 0.08,
+        "ttfbMs": 1302,
+        "firstFrameMs": 1615,
+        "rmsDb": -14.9,
+        "peakDb": -0.0,
+        "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6094,7 +5988,7 @@
         "p-其他-c-综合",
         "3545693"
       ],
-      "order": 152,
+      "order": 149,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/3545693.m3u8",
@@ -6105,14 +5999,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 538,
-        "firstFrameMs": 1828,
-        "rmsDb": -14.5,
+        "ttfbMs": 559,
+        "firstFrameMs": 1654,
+        "rmsDb": -11.7,
         "peakDb": 0.0,
-        "silentRatio": 0.013,
+        "silentRatio": 0.027,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6128,7 +6022,7 @@
         "p-浙江-c-综合",
         "4524"
       ],
-      "order": 153,
+      "order": 150,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4524.m3u8",
@@ -6139,14 +6033,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 571,
-        "firstFrameMs": 1801,
-        "rmsDb": -21.8,
-        "peakDb": -9.2,
+        "ttfbMs": 711,
+        "firstFrameMs": 4584,
+        "rmsDb": -20.9,
+        "peakDb": -9.4,
         "silentRatio": 0.0,
         "checks": 3,
-        "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "grade": "degraded",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6162,7 +6056,7 @@
         "p-其他-c-综合",
         "4976"
       ],
-      "order": 154,
+      "order": 151,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4976.m3u8",
@@ -6173,14 +6067,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 551,
-        "firstFrameMs": 2149,
-        "rmsDb": -23.3,
-        "peakDb": -6.6,
+        "ttfbMs": 2175,
+        "firstFrameMs": 2376,
+        "rmsDb": -17.8,
+        "peakDb": -6.5,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6196,7 +6090,7 @@
         "p-其他-c-综合",
         "1286"
       ],
-      "order": 155,
+      "order": 152,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1286.m3u8",
@@ -6207,14 +6101,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 539,
-        "firstFrameMs": 1666,
-        "rmsDb": -11.3,
-        "peakDb": -0.0,
+        "ttfbMs": 607,
+        "firstFrameMs": 1570,
+        "rmsDb": -11.4,
+        "peakDb": 0.0,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6230,7 +6124,7 @@
         "p-其他-c-交通",
         "28140"
       ],
-      "order": 156,
+      "order": 153,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/28140.m3u8",
@@ -6241,14 +6135,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 879,
-        "firstFrameMs": 1571,
-        "rmsDb": -8.9,
-        "peakDb": 0.0,
-        "silentRatio": 0.0,
+        "ttfbMs": 538,
+        "firstFrameMs": 2054,
+        "rmsDb": -16.8,
+        "peakDb": -1.6,
+        "silentRatio": 0.067,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6264,7 +6158,7 @@
         "p-其他-c-新闻",
         "4877"
       ],
-      "order": 157,
+      "order": 154,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4877.m3u8",
@@ -6275,14 +6169,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 563,
-        "firstFrameMs": 2382,
-        "rmsDb": -11.7,
+        "ttfbMs": 571,
+        "firstFrameMs": 1668,
+        "rmsDb": -12.4,
         "peakDb": 0.0,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6298,7 +6192,7 @@
         "p-其他-c-综合",
         "2810"
       ],
-      "order": 158,
+      "order": 155,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/2810.m3u8",
@@ -6309,14 +6203,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 534,
-        "firstFrameMs": 1445,
-        "rmsDb": -18.5,
-        "peakDb": -6.8,
+        "ttfbMs": 573,
+        "firstFrameMs": 2400,
+        "rmsDb": -16.6,
+        "peakDb": -5.0,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6332,7 +6226,7 @@
         "p-山东-c-生活",
         "60260"
       ],
-      "order": 159,
+      "order": 156,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/60260.m3u8",
@@ -6343,14 +6237,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 574,
-        "firstFrameMs": 1496,
-        "rmsDb": -18.3,
-        "peakDb": -8.1,
-        "silentRatio": 0.0,
+        "ttfbMs": 558,
+        "firstFrameMs": 1507,
+        "rmsDb": -19.4,
+        "peakDb": -8.3,
+        "silentRatio": 0.007,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6366,7 +6260,7 @@
         "p-广东-c-交通",
         "1262"
       ],
-      "order": 160,
+      "order": 157,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1262.m3u8",
@@ -6377,14 +6271,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 608,
-        "firstFrameMs": 2041,
-        "rmsDb": -22.8,
-        "peakDb": -9.5,
-        "silentRatio": 0.0,
+        "ttfbMs": 632,
+        "firstFrameMs": 1546,
+        "rmsDb": -23.8,
+        "peakDb": -10.3,
+        "silentRatio": 0.007,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6400,7 +6294,7 @@
         "p-广东-c-交通",
         "64-21"
       ],
-      "order": 161,
+      "order": 158,
       "streams": [
         {
           "url": "http://live.xmcdn.com/live/248/64.m3u8",
@@ -6418,14 +6312,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 546,
-        "firstFrameMs": 1550,
-        "rmsDb": -22.8,
-        "peakDb": -9.5,
-        "silentRatio": 0.0,
+        "ttfbMs": 544,
+        "firstFrameMs": 2023,
+        "rmsDb": -24.0,
+        "peakDb": -11.0,
+        "silentRatio": 0.013,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6441,7 +6335,7 @@
         "p-广东-c-综合",
         "470"
       ],
-      "order": 162,
+      "order": 159,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/470.m3u8",
@@ -6452,14 +6346,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 583,
-        "firstFrameMs": 2171,
-        "rmsDb": -20.7,
-        "peakDb": -8.1,
+        "ttfbMs": 1256,
+        "firstFrameMs": 1375,
+        "rmsDb": -20.1,
+        "peakDb": -8.3,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6475,7 +6369,7 @@
         "p-云南-c-新闻",
         "1926"
       ],
-      "order": 163,
+      "order": 160,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1926.m3u8",
@@ -6486,14 +6380,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 601,
-        "firstFrameMs": 1865,
-        "rmsDb": -22.5,
-        "peakDb": -6.3,
-        "silentRatio": 0.0,
+        "ttfbMs": 1551,
+        "firstFrameMs": 1590,
+        "rmsDb": -22.8,
+        "peakDb": -7.9,
+        "silentRatio": 0.067,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6509,7 +6403,7 @@
         "p-其他-c-交通",
         "4955"
       ],
-      "order": 164,
+      "order": 161,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4955.m3u8",
@@ -6520,14 +6414,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 521,
-        "firstFrameMs": 1606,
-        "rmsDb": -19.7,
-        "peakDb": -6.5,
-        "silentRatio": 0.0,
+        "ttfbMs": 577,
+        "firstFrameMs": 1653,
+        "rmsDb": -24.6,
+        "peakDb": -7.3,
+        "silentRatio": 0.007,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6543,7 +6437,7 @@
         "p-其他-c-交通",
         "64-24"
       ],
-      "order": 165,
+      "order": 162,
       "streams": [
         {
           "url": "http://live.xmcdn.com/live/258/64.m3u8",
@@ -6561,14 +6455,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 1631,
-        "firstFrameMs": 1737,
-        "rmsDb": -22.1,
-        "peakDb": -7.7,
-        "silentRatio": 0.007,
+        "ttfbMs": 493,
+        "firstFrameMs": 1656,
+        "rmsDb": -25.7,
+        "peakDb": -7.6,
+        "silentRatio": 0.027,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6584,7 +6478,7 @@
         "p-其他-c-交通",
         "88931"
       ],
-      "order": 166,
+      "order": 163,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/88931.m3u8",
@@ -6595,14 +6489,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 577,
-        "firstFrameMs": 1659,
-        "rmsDb": -27.0,
+        "ttfbMs": 580,
+        "firstFrameMs": 1975,
+        "rmsDb": -28.1,
         "peakDb": -15.4,
-        "silentRatio": 0.0,
+        "silentRatio": 0.007,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6618,7 +6512,7 @@
         "p-其他-c-交通",
         "1272"
       ],
-      "order": 167,
+      "order": 164,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1272.m3u8",
@@ -6629,48 +6523,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 597,
-        "firstFrameMs": 1350,
-        "rmsDb": -15.8,
-        "peakDb": -3.7,
-        "silentRatio": 0.007,
-        "checks": 3,
-        "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
-        "consecutiveFailures": 0
-      }
-    },
-    "2780": {
-      "id": "2780",
-      "name": "无锡交通广播 FM106.9",
-      "shortLabel": "无锡交通广播FM",
-      "program": null,
-      "favicon": null,
-      "freqMHz": 106.9,
-      "path": [
-        "p-其他",
-        "p-其他-c-交通",
-        "2780"
-      ],
-      "order": 168,
-      "streams": [
-        {
-          "url": "http://ls.qingting.fm/live/2780.m3u8",
-          "codec": "MP3",
-          "bitrateKbps": 128,
-          "priority": 0,
-          "hls": true
-        }
-      ],
-      "probe": {
-        "ttfbMs": 531,
-        "firstFrameMs": 1843,
-        "rmsDb": -14.2,
-        "peakDb": 0.0,
+        "ttfbMs": 546,
+        "firstFrameMs": 1610,
+        "rmsDb": -14.7,
+        "peakDb": -3.5,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6686,7 +6546,7 @@
         "p-其他-c-交通",
         "4900"
       ],
-      "order": 169,
+      "order": 165,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/4900.m3u8",
@@ -6697,14 +6557,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 583,
-        "firstFrameMs": 1485,
-        "rmsDb": -24.5,
-        "peakDb": -8.5,
-        "silentRatio": 0.18,
+        "ttfbMs": 547,
+        "firstFrameMs": 1625,
+        "rmsDb": -23.4,
+        "peakDb": -7.6,
+        "silentRatio": 0.017,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6720,7 +6580,7 @@
         "p-其他-c-交通",
         "80793"
       ],
-      "order": 170,
+      "order": 166,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/80793.m3u8?aac",
@@ -6731,14 +6591,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 551,
-        "firstFrameMs": 2462,
-        "rmsDb": -19.6,
-        "peakDb": -7.5,
+        "ttfbMs": 571,
+        "firstFrameMs": 1619,
+        "rmsDb": -18.5,
+        "peakDb": -7.4,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6754,7 +6614,7 @@
         "p-青海-c-经济",
         "5008"
       ],
-      "order": 171,
+      "order": 167,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/5008.m3u8",
@@ -6765,14 +6625,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 560,
-        "firstFrameMs": 1996,
-        "rmsDb": -16.5,
+        "ttfbMs": 582,
+        "firstFrameMs": 3008,
+        "rmsDb": -11.9,
         "peakDb": 0.0,
-        "silentRatio": 0.007,
+        "silentRatio": 0.0,
         "checks": 3,
-        "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "grade": "degraded",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6788,7 +6648,7 @@
         "p-其他-c-新闻",
         "1673"
       ],
-      "order": 172,
+      "order": 168,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1673.m3u8",
@@ -6799,14 +6659,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 544,
-        "firstFrameMs": 1836,
-        "rmsDb": -17.7,
-        "peakDb": -3.3,
+        "ttfbMs": 1050,
+        "firstFrameMs": 2359,
+        "rmsDb": -16.2,
+        "peakDb": -3.0,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6822,7 +6682,7 @@
         "p-广东-c-综合",
         "471"
       ],
-      "order": 173,
+      "order": 169,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/471.m3u8",
@@ -6833,14 +6693,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 579,
-        "firstFrameMs": 1629,
-        "rmsDb": -23.0,
-        "peakDb": -10.9,
-        "silentRatio": 0.027,
+        "ttfbMs": 611,
+        "firstFrameMs": 1689,
+        "rmsDb": -22.6,
+        "peakDb": -10.1,
+        "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6856,7 +6716,7 @@
         "p-其他-c-综合",
         "1223"
       ],
-      "order": 174,
+      "order": 170,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1223.m3u8",
@@ -6867,14 +6727,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 543,
-        "firstFrameMs": 2318,
-        "rmsDb": -24.3,
-        "peakDb": -4.5,
-        "silentRatio": 0.187,
+        "ttfbMs": 1252,
+        "firstFrameMs": 1964,
+        "rmsDb": -22.2,
+        "peakDb": -6.6,
+        "silentRatio": 0.087,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6890,7 +6750,7 @@
         "p-其他-c-综合",
         "5045"
       ],
-      "order": 175,
+      "order": 171,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/5045.m3u8",
@@ -6901,14 +6761,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 544,
-        "firstFrameMs": 2228,
-        "rmsDb": -15.2,
-        "peakDb": -2.0,
+        "ttfbMs": 535,
+        "firstFrameMs": 2402,
+        "rmsDb": -15.3,
+        "peakDb": -1.6,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     },
@@ -6924,7 +6784,7 @@
         "p-河北-c-故事",
         "1645"
       ],
-      "order": 176,
+      "order": 172,
       "streams": [
         {
           "url": "http://ls.qingting.fm/live/1645.m3u8",
@@ -6935,14 +6795,14 @@
         }
       ],
       "probe": {
-        "ttfbMs": 538,
-        "firstFrameMs": 1869,
-        "rmsDb": -22.2,
-        "peakDb": -9.8,
+        "ttfbMs": 1600,
+        "firstFrameMs": 1677,
+        "rmsDb": -20.8,
+        "peakDb": -9.4,
         "silentRatio": 0.0,
         "checks": 3,
         "grade": "pass",
-        "checkedAt": "2026-12-25T06:38:21+00:00",
+        "checkedAt": "2026-12-25T09:39:52+00:00",
         "consecutiveFailures": 0
       }
     }
@@ -6951,11 +6811,12 @@
     "52712",
     "4518",
     "64-7",
+    "647",
     "2785094",
     "1861",
     "1927",
-    "1275",
     "23867",
+    "1275",
     "4867",
     "1307",
     "1308",
@@ -6963,12 +6824,12 @@
     "live-2",
     "3400408",
     "905",
-    "4592896",
     "4868",
     "4865",
     "275",
     "1668",
     "1753",
+    "23873",
     "1211",
     "3244137",
     "1254",
@@ -6983,13 +6844,12 @@
     "64-16",
     "33446",
     "1291",
+    "3400403",
     "2216385",
     "2218711",
-    "1909",
     "1756",
     "4522",
     "1221",
-    "3400403",
     "1612",
     "84511",
     "64-14",
@@ -6997,49 +6857,45 @@
     "1670",
     "468",
     "64-20",
-    "2777",
     "3701149",
     "4944",
     "1158",
     "1502",
     "64-8",
     "1140",
-    "5876899",
-    "1273",
     "88933",
+    "1273",
+    "2702863",
     "4921",
     "4878",
     "4974",
     "23933",
+    "index-11",
     "24173",
     "2669405",
     "23861",
-    "1910",
     "1610",
     "60180",
     "4875",
     "4519",
-    "index-11",
-    "4956",
+    "1274",
     "23927",
     "4847",
-    "1936",
     "4937",
+    "1500",
     "64-6",
     "4969",
-    "1934",
+    "2131011",
+    "1937",
     "1902",
     "64-12",
-    "1937",
     "4848",
     "64-22",
     "2227017",
-    "1757",
     "4866",
     "1498",
     "1929",
     "1611381",
-    "1754",
     "1271",
     "5009",
     "332",
@@ -7049,11 +6905,10 @@
     "60258",
     "hxfh",
     "hyhq",
-    "4906",
     "index-2",
+    "4906",
     "nhzs",
     "1840",
-    "2811",
     "1220",
     "1101",
     "3702178",
@@ -7063,7 +6918,6 @@
     "23859",
     "1665",
     "76765",
-    "1646",
     "1260",
     "64-19",
     "5057",
@@ -7072,10 +6926,12 @@
     "5016",
     "4911",
     "333",
-    "64-3",
     "60358",
+    "64-3",
+    "23865",
     "1758",
     "1263",
+    "339",
     "64-11",
     "1511803",
     "4054",
@@ -7088,9 +6944,9 @@
     "64-23",
     "86747",
     "2915753",
-    "78923",
-    "469",
+    "2812",
     "1903",
+    "469",
     "1862",
     "23863",
     "336",
@@ -7099,6 +6955,7 @@
     "1611",
     "1672",
     "1644",
+    "4018",
     "23891",
     "3545693",
     "4524",
@@ -7116,7 +6973,6 @@
     "64-24",
     "88931",
     "1272",
-    "2780",
     "4900",
     "80793",
     "5008",
