@@ -40,12 +40,13 @@
       "province": "其他",
       "category": "音乐",
       "freqMHz": null,
-      "url": "http://ls-hw.qtfm.cn/live/5022038/64k.m3u8",
+      "url": "http://ls.qingting.fm/live/5022038/64k.m3u8?format=aac",
       "optUrls": [
+        "http://ls-hw.qtfm.cn/live/5022038/64k.m3u8?format=aac",
         "http://lhttp.qingting.fm/live/5022038/64k.mp3",
         "http://lhttp.qtfm.cn/live/5022038/64k.mp3"
       ],
-      "note": "非官方网络源（低优先级）：蜻蜓 FM id=5022038，网上多误标为「CRI 怀旧金曲频道」，实为栾城怀旧金曲965（河北地方台；CRI 怀旧金曲频道 2013 年已改版、2017 年停播）。主源改用蜻蜓 HLS 中转 ls-hw.qtfm.cn（首帧 0.3–0.6s，本机 3 次采样 2 次达标、中位数 pass；偶尔有一次 10s 慢启动）；两条 MP3 64k 直连（lhttp）仅作备源，直连首帧 3.5–8.3s 超出 6s 阈值，2026-12-25 CI 首轮即以 8356ms 被拒"
+      "note": "非官方网络源（低优先级）：蜻蜓 FM id=5022038，网上多误标为「CRI 怀旧金曲频道」，实为栾城怀旧金曲965（河北地方台；CRI 怀旧金曲频道 2013 年已改版、2017 年停播）。主源用蜻蜓 HLS + ?format=aac 参数取纯音频 ADTS AAC 分片（与正常台 274 同构，避开带 h264 视频轨的 .ts 分片导致电视端 Media3 卡缓冲）；2026-12-25 本机三段探测首帧 672/515/379ms 全 pass。备用 ls-hw 同源 aac HLS 与两条 lhttp MP3 直连（直连首帧 3.5–8.3s，偶超 6s 阈值）"
     }
   ],
   "overrides": [
