@@ -1,6 +1,6 @@
 {
-  "version": "v20261224",
-  "catalog": "radio-catalog.v20261224.json",
-  "updatedAt": "2026-12-24T11:47:08+00:00",
-  "checkType": "daily"
+  "version": "v20261225",
+  "catalog": "radio-catalog.v20261225.json",
+  "updatedAt": "2026-12-25T06:04:00+00:00",
+  "checkType": "full"
 }
