@@ -76,7 +76,7 @@ radio-cloud/
 
 当前条目：上海动感101音乐广播 FM101.7（蜻蜓 id=274，主源 HLS + .ts HLS / MP3 两条备源）、
 CGTN Radio FM91.5（官方 sk.cri.cn/am846.m3u8）、CRI 世界华声（官方 sk.cri.cn/hxfh.m3u8）、
-怀旧金曲（网络音乐源，蜻蜓 id=5022038，非官方 MP3 直连，低优先级）。
+怀旧金曲（网络音乐源，蜻蜓 id=5022038，非官方；主源走蜻蜓 HLS 中转 `ls-hw.qtfm.cn/live/5022038/64k.m3u8`，两条 `lhttp` MP3 直连作备源，低优先级）。
 
 2026-12-25 新增顶层 `overrides` 数组：按 `url` 匹配主清单或补充条目，只覆盖 `name` / `shortLabel` /
 `optUrls`（不改 URL、ID 与检测口径）。当前用于去掉 CRI 三条的 `(Opt-2)` 后缀、修正被截断的短标签
