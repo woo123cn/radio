@@ -74,7 +74,14 @@ radio-cloud/
 条目字段：`name`（客户端按名称关键词归类，音乐台名称须含「音乐」）/ `shortLabel`（可选，≤8 字）/
 `province` / `category` / `freqMHz` / `url`（主源）/ `optUrls`（备源列表，按顺序挂入 `streams[]` 低优先级）。
 
-当前条目：上海动感101音乐广播 FM101.7（蜻蜓 id=274，主源 HLS + .ts HLS / MP3 两条备源）。
+当前条目：上海动感101音乐广播 FM101.7（蜻蜓 id=274，主源 HLS + .ts HLS / MP3 两条备源）、
+CGTN Radio FM91.5（官方 sk.cri.cn/am846.m3u8）、CRI 世界华声（官方 sk.cri.cn/hxfh.m3u8）、
+怀旧金曲（网络音乐源，蜻蜓 id=5022038，非官方 MP3 直连，低优先级）。
+
+2026-12-25 新增顶层 `overrides` 数组：按 `url` 匹配主清单或补充条目，只覆盖 `name` / `shortLabel` /
+`optUrls`（不改 URL、ID 与检测口径）。当前用于去掉 CRI 三条的 `(Opt-2)` 后缀、修正被截断的短标签
+（`CRI 环球资讯广播 FM90.5` / `CRI 中文环球广播` / `CRI 南海之声`）。`Collector.merge_supplement()` 合并后调用
+`apply_overrides()`，规则写进 `load_overrides()` / `apply_overrides()`。
 
 ## 运行方式（拿到参数、装好 ffmpeg 后）
 

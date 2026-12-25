@@ -216,8 +216,74 @@ def load_supplement() -> list[Candidate]:
     return out
 
 
+def load_overrides() -> dict[str, dict]:
+    """补充清单 overrides（2026-12-25 新增）：按归一化 URL 匹配主清单 / 补充条目，
+    只覆盖展示与备源字段（name / shortLabel / optUrls），不改 URL、不改 ID、不改检测口径。
+    用途：上游清单里带 "(Opt-2)" 后缀的台名、截断难看的短标签，以及给已有频道追加备源。
+    """
+    path = C.SUPPLEMENT_PATH
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    items = data.get("overrides") if isinstance(data, dict) else None
+    if not isinstance(items, list):
+        return {}
+    out: dict[str, dict] = {}
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        url = normalize_url(str(item.get("url") or ""))
+        if not url:
+            continue
+        patch: dict = {}
+        name = str(item.get("name") or "").strip()
+        if name:
+            patch["name"] = name
+        label = str(item.get("shortLabel") or "").strip()
+        if label:
+            patch["shortLabel"] = label
+        extra: list[str] = []
+        for raw in item.get("optUrls") or []:
+            u = normalize_url(str(raw))
+            if u and u != url and u not in extra:
+                extra.append(u)
+        if extra:
+            patch["optUrls"] = extra
+        if patch:
+            out[url] = patch
+    return out
+
+
+def apply_overrides(candidates: list[Candidate]) -> int:
+    """把 overrides 的展示字段覆盖到 URL 匹配的候选；返回命中条数。"""
+    overrides = load_overrides()
+    if not overrides:
+        return 0
+    hit = 0
+    for c in candidates:
+        patch = overrides.get(normalize_url(c.url))
+        if not patch:
+            continue
+        if "name" in patch:
+            c.name = patch["name"]
+        if "shortLabel" in patch:
+            c.shortLabel = patch["shortLabel"]
+        if "optUrls" in patch:
+            merged = list(c.optUrls)
+            for u in patch["optUrls"]:
+                if u not in merged and u != c.url:
+                    merged.append(u)
+            c.optUrls = merged
+        hit += 1
+    return hit
+
+
 def merge_supplement(candidates: list[Candidate]) -> tuple[list[Candidate], int]:
-    """主清单候选 + 补充源合并：按归一化 URL 去重，补充条目 ID 沿用 unique_id 保证唯一。"""
+    """主清单候选 + 补充源合并：按归一化 URL 去重，补充条目 ID 沿用 unique_id 保证唯一；
+    合并后再按 overrides 覆盖展示字段（主清单与补充条目都适用）。"""
     used_urls = {c.url for c in candidates}
     used_ids = {c.id for c in candidates}
     added = 0
@@ -228,6 +294,7 @@ def merge_supplement(candidates: list[Candidate]) -> tuple[list[Candidate], int]
         used_urls.add(c.url)
         candidates.append(c)
         added += 1
+    apply_overrides(candidates)
     return candidates, added
 
 

@@ -1,7 +1,7 @@
 {
   "schema": "radio-supplement/v1",
-  "updatedAt": "2026-12-24",
-  "note": "云端流水线补充源清单：Collector 读取后与主清单（Gitee radio1.m3u）合并去重，统一走 Probe -> Grader -> Mapper -> Publisher，不修改上游清单与 catalog schema。字段：name / shortLabel / province / category / freqMHz / url / optUrls。客户端按名称关键词归类，音乐台名称需含「音乐」。",
+  "updatedAt": "2026-12-25",
+  "note": "云端流水线补充源清单：Collector 读取后与主清单（Gitee radio1.m3u）合并去重，统一走 Probe -> Grader -> Mapper -> Publisher，不修改上游清单与 catalog schema。字段：name / shortLabel / province / category / freqMHz / url / optUrls。客户端按名称关键词归类，音乐台名称需含「音乐」。overrides（2026-12-25 新增）：按 url 匹配主清单或补充条目，只覆盖 name / shortLabel / optUrls（不改 URL、ID 与检测口径），用于去 (Opt-2) 后缀、修短标签截断、给已有频道挂备源。",
   "entries": [
     {
       "name": "上海动感101音乐广播 FM101.7",
@@ -15,6 +15,53 @@
         "http://lhttp.qingting.fm/live/274/64k.mp3"
       ],
       "note": "上海广播电视台流行音乐广播（动感101）FM101.7，蜻蜓 id=274；主源 HLS(AAC 64k)，备源 .ts 切片 HLS 与 MP3 直连"
+    },
+    {
+      "name": "CGTN Radio FM91.5",
+      "shortLabel": "CGTN",
+      "province": "其他",
+      "category": "综合",
+      "freqMHz": 91.5,
+      "url": "http://sk.cri.cn/am846.m3u8",
+      "note": "中央广播电视总台 CGTN Radio（原 CRI NEWS Plus 英语环球广播，北京 FM91.5 / AM846）；2025-12-23 轻松调频停播后接替 91.5。官方 sk.cri.cn HLS，2026-12-25 实测 AAC-LC 48kHz 约 259kbps、8/8 次轮询成功"
+    },
+    {
+      "name": "CRI 世界华声",
+      "shortLabel": "CRI世界华声",
+      "province": "其他",
+      "category": "综合",
+      "freqMHz": null,
+      "url": "http://sk.cri.cn/hxfh.m3u8",
+      "note": "中国国际广播电台世界华声（原海峡飞虹，闽南语 / 粤语 / 客家话等方言网络电台，无 FM）；官方 sk.cri.cn HLS，2026-12-25 实测 AAC-LC 约 259kbps、8/8 次轮询成功"
+    },
+    {
+      "name": "怀旧金曲（网络音乐源）",
+      "shortLabel": "怀旧金曲965",
+      "province": "其他",
+      "category": "音乐",
+      "freqMHz": null,
+      "url": "http://lhttp.qingting.fm/live/5022038/64k.mp3",
+      "optUrls": [
+        "http://lhttp.qtfm.cn/live/5022038/64k.mp3"
+      ],
+      "note": "非官方网络源（低优先级）：蜻蜓 FM id=5022038，网上多误标为「CRI 怀旧金曲频道」，实为栾城怀旧金曲965（河北地方台；CRI 怀旧金曲频道 2013 年已改版、2017 年停播）。仅 MP3 64k 直连、无 HLS，2026-12-25 本机实测较慢（约 35–40kbps、偶发超时），稳定性不保证，仅作音乐类补充"
+    }
+  ],
+  "overrides": [
+    {
+      "url": "http://sk.cri.cn/905.m3u8",
+      "name": "CRI 环球资讯广播 FM90.5",
+      "shortLabel": "CRI环球资讯"
+    },
+    {
+      "url": "http://sk.cri.cn/hyhq.m3u8",
+      "name": "CRI 中文环球广播",
+      "shortLabel": "CRI中文环球"
+    },
+    {
+      "url": "http://sk.cri.cn/nhzs.m3u8",
+      "name": "CRI 南海之声",
+      "shortLabel": "CRI南海之声"
     }
   ]
 }
